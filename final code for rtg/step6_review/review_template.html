@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>בדיקת בריכות</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #f4f4f2; color: #222; }
+  header { position: sticky; top: 0; background: #fff; padding: 10px 16px; border-bottom: 1px solid #ddd;
+           display: flex; gap: 16px; align-items: center; z-index: 1; }
+  main { display: flex; flex-direction: column; align-items: center; padding: 16px; }
+  img { width: 512px; max-width: 95vw; image-rendering: auto; border: 1px solid #ccc; }
+  .btns { display: flex; gap: 8px; margin: 12px 0; }
+  button { font-size: 16px; padding: 10px 16px; border: 1px solid #aaa; border-radius: 6px; background: #fff; cursor: pointer; }
+  button.on { background: #2b6cb0; color: #fff; border-color: #2b6cb0; }
+  .muted { color: #777; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <strong>בדיקת בריכות</strong>
+  <span id="progress" class="muted"></span>
+  <button id="save">שמירה (labels.csv)</button>
+  <span class="muted">מקשים: 1 אופציה לבריכה · 2 בוודאות לא · ← → מעבר</span>
+</header>
+<main>
+  <div id="title" class="muted"></div>
+  <img id="pic" alt="">
+  <div class="btns">
+    <button data-l="maybe">1 אופציה לבריכה</button>
+    <button data-l="no">2 בוודאות לא</button>
+  </div>
+  <div class="btns">
+    <button id="prev">→ הקודם</button>
+    <button id="next">הבא ←</button>
+  </div>
+  <div class="muted">תמונה: Esri World Imagery (ללא תאריך, בעיקר קיץ). הקו האדום = המועמדת.</div>
+</main>
+<script>
+const ITEMS = __ITEMS__;
+const KEY = "pool_review_labels_v2";
+const labels = JSON.parse(localStorage.getItem(KEY) || "{}");
+let i = ITEMS.findIndex(it => !labels[it.id]);
+if (i < 0) i = 0;
+
+function show() {
+  const it = ITEMS[i];
+  document.getElementById("pic").src = it.review_image;
+  document.getElementById("title").textContent = `${i + 1} / ${ITEMS.length}  ·  ${it.id.replace(/^(pool|rtg)_/, "#")}`;
+  document.querySelectorAll("[data-l]").forEach(b => b.classList.toggle("on", labels[it.id] === b.dataset.l));
+  document.getElementById("progress").textContent = `סומנו ${Object.keys(labels).length} מתוך ${ITEMS.length}`;
+}
+function mark(l) {
+  labels[ITEMS[i].id] = l;
+  localStorage.setItem(KEY, JSON.stringify(labels));
+  if (i < ITEMS.length - 1) i++;
+  show();
+}
+document.querySelectorAll("[data-l]").forEach(b => b.onclick = () => mark(b.dataset.l));
+document.getElementById("prev").onclick = () => { if (i > 0) i--; show(); };
+document.getElementById("next").onclick = () => { if (i < ITEMS.length - 1) i++; show(); };
+document.addEventListener("keydown", e => {
+  const m = { "1": "maybe", "2": "no" }[e.key];
+  if (m) mark(m);
+  if (e.key === "ArrowLeft" && i < ITEMS.length - 1) { i++; show(); }
+  if (e.key === "ArrowRight" && i > 0) { i--; show(); }
+});
+document.getElementById("save").onclick = () => {
+  const rows = ["id,label", ...Object.entries(labels).map(([k, v]) => `${k},${v}`)];
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([rows.join("\n")], { type: "text/csv" }));
+  a.download = "labels.csv";
+  a.click();
+};
+show();
+</script>
+</body>
+</html>

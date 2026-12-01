@@ -43,3 +43,14 @@ config_secret.py
 
 # OS
 .DS_Store
+
+# Final code: downloaded / generated, not for git
+final code for rtg/step6_review/images/
+final code for rtg/step6_review/model/
+final code for rtg/step6_review/review.html
+final code for rtg/step6_review/errors.html
+final code for rtg/data/ms_buildings/
+final code for rtg/step2_planet/cache
+final code for rtg/step3_merge_years/output/rtg_check.csv
+final code for rtg/docs/previous_report_2026-11/
+final code for rtg/extras/

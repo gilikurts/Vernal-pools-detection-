@@ -1,0 +1,603 @@
+﻿id,group,pool_id,n_years,zone_detail,lat,lon,review_image,clip_image,clip_top,p_not_pool,clip_says,label,probe_p_no,probe_says,probe_cv
+pool_264,candidate,264,2,urban,32.428038,35.023487,images/review/pool_264.png,images/clip/pool_264.png,an agricultural field,0.385,pool,,0.738,no,
+pool_301,candidate,301,4,urban,32.387952,35.068582,images/review/pool_301.png,images/clip/pool_301.png,a construction site,0.674,not_pool,,0.848,no,
+pool_333,candidate,333,4,natural,32.467202,35.108548,images/review/pool_333.png,images/clip/pool_333.png,a construction site,0.883,not_pool,no,0.669,no,no
+pool_373,candidate,373,4,natural,32.384061,35.081203,images/review/pool_373.png,images/clip/pool_373.png,a construction site,0.827,not_pool,,0.756,no,
+pool_821,candidate,821,2,agriculture,31.701339,34.741923,images/review/pool_821.png,images/clip/pool_821.png,an agricultural field,0.053,pool,,0.649,no,
+pool_850,candidate,850,3,agriculture,31.613851,34.686034,images/review/pool_850.png,images/clip/pool_850.png,solar panels,0.774,not_pool,,0.714,no,
+pool_982,candidate,982,2,agriculture,31.866074,34.840554,images/review/pool_982.png,images/clip/pool_982.png,an agricultural field,0.2,pool,,0.48,maybe,
+pool_1348,candidate,1348,2,urban,32.152563,35.051604,images/review/pool_1348.png,images/clip/pool_1348.png,a building roof,0.759,not_pool,,0.773,no,
+pool_1384,candidate,1384,5,natural,32.093617,35.005269,images/review/pool_1384.png,images/clip/pool_1384.png,a wetland,0.371,pool,,0.219,maybe,
+pool_1974,candidate,1974,2,agriculture,32.50067,34.948777,images/review/pool_1974.png,images/clip/pool_1974.png,bare soil,0.125,pool,maybe,0.306,maybe,maybe
+pool_2004,candidate,2004,2,park,32.407684,35.021518,images/review/pool_2004.png,images/clip/pool_2004.png,solar panels,0.612,not_pool,no,0.714,no,no
+pool_2086,candidate,2086,2,natural,32.246277,34.863187,images/review/pool_2086.png,images/clip/pool_2086.png,an agricultural field,0.018,pool,maybe,0.294,maybe,maybe
+pool_2139,candidate,2139,3,park,32.128666,34.803819,images/review/pool_2139.png,images/clip/pool_2139.png,a wetland,0.218,pool,,0.279,maybe,
+pool_2516,candidate,2516,2,agriculture,32.541388,35.039015,images/review/pool_2516.png,images/clip/pool_2516.png,solar panels,0.558,not_pool,no,0.665,no,no
+pool_2558,candidate,2558,5,quarry,32.478978,35.063598,images/review/pool_2558.png,images/clip/pool_2558.png,grassland or shrubland,0.078,pool,maybe,0.16,maybe,maybe
+pool_2618,candidate,2618,3,urban,32.411889,35.05889,images/review/pool_2618.png,images/clip/pool_2618.png,a construction site,0.778,not_pool,no,0.755,no,no
+pool_2627,candidate,2627,2,agriculture,32.410414,35.015312,images/review/pool_2627.png,images/clip/pool_2627.png,a construction site,0.795,not_pool,maybe,0.672,no,no
+pool_2635,candidate,2635,3,natural,32.403042,35.058105,images/review/pool_2635.png,images/clip/pool_2635.png,an agricultural field,0.259,pool,no,0.763,no,no
+pool_2644,candidate,2644,2,natural,32.399703,35.05614,images/review/pool_2644.png,images/clip/pool_2644.png,shade nets,0.844,not_pool,,0.733,no,
+pool_2650,candidate,2650,3,urban,32.391203,35.041763,images/review/pool_2650.png,images/clip/pool_2650.png,a swimming pool,0.958,not_pool,no,0.709,no,no
+pool_2657,candidate,2657,4,natural,32.38365,35.064197,images/review/pool_2657.png,images/clip/pool_2657.png,an agricultural field,0.414,pool,,0.752,no,
+pool_2674,candidate,2674,2,natural,32.370827,35.055739,images/review/pool_2674.png,images/clip/pool_2674.png,a building roof,0.804,not_pool,,0.841,no,
+pool_2690,candidate,2690,2,natural,32.507745,35.2374,images/review/pool_2690.png,images/clip/pool_2690.png,a building roof,0.713,not_pool,,0.852,no,
+pool_2691,candidate,2691,2,natural,32.507149,35.23721,images/review/pool_2691.png,images/clip/pool_2691.png,a building roof,0.953,not_pool,,0.827,no,
+pool_2692,candidate,2692,2,agriculture,32.503792,35.253798,images/review/pool_2692.png,images/clip/pool_2692.png,a construction site,0.846,not_pool,,0.719,no,
+pool_2699,candidate,2699,2,agriculture,32.492908,35.262284,images/review/pool_2699.png,images/clip/pool_2699.png,a pond with water,0.492,pool,,0.782,no,
+pool_2705,candidate,2705,5,urban,32.432282,35.07884,images/review/pool_2705.png,images/clip/pool_2705.png,trees,0.537,not_pool,no,0.795,no,no
+pool_2717,candidate,2717,3,natural,32.375843,35.211057,images/review/pool_2717.png,images/clip/pool_2717.png,trees,0.213,pool,,0.347,maybe,
+pool_2728,candidate,2728,2,natural,32.334011,35.205353,images/review/pool_2728.png,images/clip/pool_2728.png,a construction site,0.879,not_pool,,0.75,no,
+pool_2739,candidate,2739,3,agriculture,31.841925,34.914413,images/review/pool_2739.png,images/clip/pool_2739.png,an agricultural field,0.214,pool,maybe,0.441,maybe,no
+pool_2753,candidate,2753,3,quarry,31.766364,35.019101,images/review/pool_2753.png,images/clip/pool_2753.png,a wetland,0.275,pool,maybe,0.28,maybe,maybe
+pool_2757,candidate,2757,2,natural,31.756848,34.918232,images/review/pool_2757.png,images/clip/pool_2757.png,a swimming pool,0.656,not_pool,,0.4,maybe,
+pool_2761,candidate,2761,2,agriculture,31.739537,34.875254,images/review/pool_2761.png,images/clip/pool_2761.png,solar panels,0.713,not_pool,,0.659,no,
+pool_2764,candidate,2764,2,agriculture,31.725661,34.875165,images/review/pool_2764.png,images/clip/pool_2764.png,an agricultural field,0.368,pool,maybe,0.62,no,no
+pool_2766,candidate,2766,2,quarry,31.71477,35.021501,images/review/pool_2766.png,images/clip/pool_2766.png,bare soil,0.384,pool,maybe,0.294,maybe,maybe
+pool_2769,candidate,2769,4,agriculture,31.706692,34.941748,images/review/pool_2769.png,images/clip/pool_2769.png,bare soil,0.511,not_pool,,0.55,no,
+pool_2831,candidate,2831,2,park,31.984343,34.819999,images/review/pool_2831.png,images/clip/pool_2831.png,a construction site,0.877,not_pool,maybe,0.553,no,no
+pool_2881,candidate,2881,3,agriculture,31.959059,34.770423,images/review/pool_2881.png,images/clip/pool_2881.png,a construction site,0.742,not_pool,no,0.404,maybe,maybe
+pool_2902,candidate,2902,2,agriculture,31.947306,34.761212,images/review/pool_2902.png,images/clip/pool_2902.png,bare soil,0.434,pool,maybe,0.261,maybe,maybe
+pool_2909,candidate,2909,3,rural_settlement,31.942748,34.759055,images/review/pool_2909.png,images/clip/pool_2909.png,bare soil,0.245,pool,,0.725,no,
+pool_2932,candidate,2932,2,agriculture,31.933857,34.849002,images/review/pool_2932.png,images/clip/pool_2932.png,a swimming pool,0.595,not_pool,,0.676,no,
+pool_2965,candidate,2965,2,agriculture,31.920382,34.836235,images/review/pool_2965.png,images/clip/pool_2965.png,an agricultural field,0.198,pool,maybe,0.403,maybe,maybe
+pool_2966,candidate,2966,3,industry,31.918848,34.962104,images/review/pool_2966.png,images/clip/pool_2966.png,a construction site,0.97,not_pool,,0.703,no,
+pool_2971,candidate,2971,2,industry,31.921091,34.89608,images/review/pool_2971.png,images/clip/pool_2971.png,a quarry,0.68,not_pool,,0.268,maybe,
+pool_2974,candidate,2974,2,quarry,31.91203,34.922796,images/review/pool_2974.png,images/clip/pool_2974.png,bare soil,0.398,pool,maybe,0.255,maybe,maybe
+pool_2994,candidate,2994,2,natural,31.905439,34.921064,images/review/pool_2994.png,images/clip/pool_2994.png,a quarry,0.757,not_pool,,0.251,maybe,
+pool_3093,candidate,3093,3,agriculture,31.854527,34.819864,images/review/pool_3093.png,images/clip/pool_3093.png,a construction site,0.775,not_pool,maybe,0.652,no,no
+pool_3118,candidate,3118,4,industry,31.839358,34.66182,images/review/pool_3118.png,images/clip/pool_3118.png,a construction site,0.819,not_pool,,0.618,no,
+pool_3283,candidate,3283,3,urban,32.011264,34.795197,images/review/pool_3283.png,images/clip/pool_3283.png,a swimming pool,0.535,not_pool,,0.749,no,
+pool_3310,candidate,3310,5,urban,31.991937,34.826226,images/review/pool_3310.png,images/clip/pool_3310.png,a paved road,0.7,not_pool,,0.34,maybe,
+pool_3340,candidate,3340,2,natural,31.624789,35.035109,images/review/pool_3340.png,images/clip/pool_3340.png,a construction site,0.775,not_pool,,0.712,no,
+pool_3343,candidate,3343,2,agriculture,31.632276,34.756201,images/review/pool_3343.png,images/clip/pool_3343.png,a construction site,0.918,not_pool,,0.737,no,
+pool_3357,candidate,3357,3,natural,31.621283,35.017512,images/review/pool_3357.png,images/clip/pool_3357.png,a construction site,0.991,not_pool,,0.793,no,
+pool_3444,candidate,3444,3,agriculture,31.581867,34.902169,images/review/pool_3444.png,images/clip/pool_3444.png,a pond with water,0.029,pool,maybe,0.293,maybe,maybe
+pool_3536,candidate,3536,2,urban,32.030145,35.099374,images/review/pool_3536.png,images/clip/pool_3536.png,a construction site,0.693,not_pool,,0.706,no,
+pool_3544,candidate,3544,3,natural,31.95191,35.201756,images/review/pool_3544.png,images/clip/pool_3544.png,a construction site,0.853,not_pool,,0.758,no,
+pool_3545,candidate,3545,4,natural,31.951271,35.194819,images/review/pool_3545.png,images/clip/pool_3545.png,a construction site,0.932,not_pool,,0.758,no,
+pool_3674,candidate,3674,3,agriculture,31.639022,34.601376,images/review/pool_3674.png,images/clip/pool_3674.png,bare soil,0.28,pool,,0.257,maybe,
+pool_3699,candidate,3699,3,agriculture,31.544049,34.61696,images/review/pool_3699.png,images/clip/pool_3699.png,a pond with water,0.182,pool,no,0.57,no,no
+pool_3744,candidate,3744,2,natural,31.522148,34.555678,images/review/pool_3744.png,images/clip/pool_3744.png,trees,0.219,pool,,0.245,maybe,
+pool_3797,candidate,3797,2,industry,31.798044,34.765787,images/review/pool_3797.png,images/clip/pool_3797.png,a quarry,0.692,not_pool,,0.372,maybe,
+pool_3964,candidate,3964,2,rural_settlement,32.274328,34.876301,images/review/pool_3964.png,images/clip/pool_3964.png,a wetland,0.409,pool,no,0.681,no,no
+pool_3983,candidate,3983,3,urban,32.256209,34.993427,images/review/pool_3983.png,images/clip/pool_3983.png,a pond with water,0.516,not_pool,maybe,0.507,no,no
+pool_4002,candidate,4002,4,natural,32.229585,35.046132,images/review/pool_4002.png,images/clip/pool_4002.png,a concrete-lined reservoir,0.978,not_pool,,0.665,no,
+pool_4015,candidate,4015,2,park,32.20045,34.867658,images/review/pool_4015.png,images/clip/pool_4015.png,a pond with water,0.034,pool,,0.599,no,
+pool_4185,candidate,4185,4,agriculture,32.121681,34.957898,images/review/pool_4185.png,images/clip/pool_4185.png,a construction site,0.892,not_pool,,0.811,no,
+pool_4388,candidate,4388,2,urban,32.065795,34.876699,images/review/pool_4388.png,images/clip/pool_4388.png,a quarry,0.717,not_pool,,0.579,no,
+pool_4463,candidate,4463,4,natural,32.311789,35.063258,images/review/pool_4463.png,images/clip/pool_4463.png,a construction site,0.96,not_pool,,0.822,no,
+pool_4464,candidate,4464,5,natural,32.311631,35.060534,images/review/pool_4464.png,images/clip/pool_4464.png,a construction site,0.862,not_pool,,0.84,no,
+pool_4466,candidate,4466,2,urban,32.30978,35.047407,images/review/pool_4466.png,images/clip/pool_4466.png,a construction site,0.479,pool,no,0.489,maybe,maybe
+pool_4487,candidate,4487,2,natural,32.192701,35.171909,images/review/pool_4487.png,images/clip/pool_4487.png,a construction site,0.797,not_pool,,0.812,no,
+pool_4509,candidate,4509,5,rural_settlement,32.554849,34.913694,images/review/pool_4509.png,images/clip/pool_4509.png,a swimming pool,0.996,not_pool,,0.619,no,
+pool_4603,candidate,4603,4,urban,32.320535,34.847283,images/review/pool_4603.png,images/clip/pool_4603.png,a building roof,0.943,not_pool,no,0.777,no,no
+pool_4664,candidate,4664,3,agriculture,32.365486,34.864817,images/review/pool_4664.png,images/clip/pool_4664.png,bare soil,0.131,pool,maybe,0.265,maybe,maybe
+pool_4712,candidate,4712,3,urban,32.773254,35.036595,images/review/pool_4712.png,images/clip/pool_4712.png,trees,0.287,pool,,0.659,no,
+pool_4714,candidate,4714,2,urban,32.767462,34.965343,images/review/pool_4714.png,images/clip/pool_4714.png,a pond with water,0.079,pool,,0.561,no,
+pool_4988,candidate,4988,2,urban,32.21451,35.238789,images/review/pool_4988.png,images/clip/pool_4988.png,a construction site,0.9,not_pool,,0.688,no,
+pool_4989,candidate,4989,2,natural,32.209518,35.2148,images/review/pool_4989.png,images/clip/pool_4989.png,a building roof,0.956,not_pool,,0.822,no,
+pool_5143,candidate,5143,4,natural,32.259067,34.846257,images/review/pool_5143.png,images/clip/pool_5143.png,trees,0.092,pool,maybe,0.358,maybe,maybe
+pool_5144,candidate,5144,5,natural,32.257101,34.854131,images/review/pool_5144.png,images/clip/pool_5144.png,a pond with water,0.211,pool,,0.265,maybe,
+pool_5173,candidate,5173,3,agriculture,32.184604,34.95942,images/review/pool_5173.png,images/clip/pool_5173.png,an agricultural field,0.174,pool,,0.83,no,
+pool_5176,candidate,5176,2,industry,32.180755,34.957109,images/review/pool_5176.png,images/clip/pool_5176.png,a wetland,0.212,pool,maybe,0.307,maybe,maybe
+pool_5201,candidate,5201,5,park,32.135773,34.81206,images/review/pool_5201.png,images/clip/pool_5201.png,a pond with water,0.127,pool,,0.42,maybe,
+pool_5229,candidate,5229,3,agriculture,32.104654,34.934705,images/review/pool_5229.png,images/clip/pool_5229.png,a quarry,0.736,not_pool,,0.683,no,
+pool_5230,candidate,5230,3,agriculture,32.109134,34.869827,images/review/pool_5230.png,images/clip/pool_5230.png,a pond with water,0.564,not_pool,maybe,0.26,maybe,maybe
+pool_5269,candidate,5269,5,natural,32.036921,34.801393,images/review/pool_5269.png,images/clip/pool_5269.png,a pond with water,0.466,pool,,0.325,maybe,
+pool_5331,candidate,5331,2,natural,31.927465,34.755407,images/review/pool_5331.png,images/clip/pool_5331.png,a wetland,0.128,pool,,0.245,maybe,
+pool_5340,candidate,5340,4,quarry,31.904295,34.928749,images/review/pool_5340.png,images/clip/pool_5340.png,a paved road,0.733,not_pool,,0.301,maybe,
+pool_5417,candidate,5417,4,urban,31.814026,34.640359,images/review/pool_5417.png,images/clip/pool_5417.png,a swimming pool,0.929,not_pool,,0.664,no,
+pool_5586,candidate,5586,2,urban,31.646901,34.567377,images/review/pool_5586.png,images/clip/pool_5586.png,a construction site,0.912,not_pool,no,0.797,no,no
+pool_5601,candidate,5601,3,agriculture,31.63618,34.747894,images/review/pool_5601.png,images/clip/pool_5601.png,a construction site,0.645,not_pool,,0.556,no,
+pool_5713,candidate,5713,2,agriculture,32.649072,35.129208,images/review/pool_5713.png,images/clip/pool_5713.png,a pond with water,0.027,pool,no,0.418,maybe,maybe
+pool_5751,candidate,5751,2,agriculture,32.432742,35.255841,images/review/pool_5751.png,images/clip/pool_5751.png,a building roof,0.82,not_pool,no,0.726,no,no
+pool_5785,candidate,5785,3,agriculture,31.856726,34.887357,images/review/pool_5785.png,images/clip/pool_5785.png,an agricultural field,0.309,pool,,0.843,no,
+pool_5801,candidate,5801,2,urban,32.143137,35.013865,images/review/pool_5801.png,images/clip/pool_5801.png,a building roof,0.822,not_pool,no,0.79,no,no
+pool_5857,candidate,5857,2,natural,32.356491,35.116985,images/review/pool_5857.png,images/clip/pool_5857.png,a building roof,0.647,not_pool,no,0.732,no,no
+pool_5901,candidate,5901,5,urban,32.332357,35.031625,images/review/pool_5901.png,images/clip/pool_5901.png,a construction site,0.923,not_pool,,0.842,no,
+pool_5910,candidate,5910,3,urban,32.18817,34.988411,images/review/pool_5910.png,images/clip/pool_5910.png,a construction site,0.738,not_pool,,0.893,no,
+pool_5933,candidate,5933,2,rural_settlement,31.878961,34.920898,images/review/pool_5933.png,images/clip/pool_5933.png,a construction site,0.552,not_pool,maybe,0.376,maybe,maybe
+pool_5997,candidate,5997,3,natural,32.269183,34.834783,images/review/pool_5997.png,images/clip/pool_5997.png,a paved road,0.556,not_pool,maybe,0.306,maybe,maybe
+pool_6017,candidate,6017,3,natural,32.390318,35.056788,images/review/pool_6017.png,images/clip/pool_6017.png,an agricultural field,0.246,pool,,0.839,no,
+pool_6021,candidate,6021,2,infrastructure,31.98925,34.744184,images/review/pool_6021.png,images/clip/pool_6021.png,a construction site,0.829,not_pool,,0.322,maybe,
+pool_6042,candidate,6042,5,agriculture,32.346587,34.891915,images/review/pool_6042.png,images/clip/pool_6042.png,a pond with water,0.516,not_pool,,0.795,no,
+pool_6045,candidate,6045,3,quarry,31.714541,35.0197,images/review/pool_6045.png,images/clip/pool_6045.png,a pond with water,0.494,pool,maybe,0.252,maybe,maybe
+pool_6058,candidate,6058,5,natural,32.254292,34.852053,images/review/pool_6058.png,images/clip/pool_6058.png,an agricultural field,0.277,pool,maybe,0.353,maybe,maybe
+pool_6068,candidate,6068,2,industry,31.963375,34.891862,images/review/pool_6068.png,images/clip/pool_6068.png,a pond with water,0.051,pool,,0.632,no,
+pool_6094,candidate,6094,3,natural,31.82493,34.667041,images/review/pool_6094.png,images/clip/pool_6094.png,trees,0.081,pool,,0.373,maybe,
+pool_6135,candidate,6135,2,agriculture,31.611773,34.693406,images/review/pool_6135.png,images/clip/pool_6135.png,solar panels,0.513,not_pool,no,0.717,no,no
+pool_6227,candidate,6227,3,park,32.136644,34.813213,images/review/pool_6227.png,images/clip/pool_6227.png,an agricultural field,0.062,pool,maybe,0.514,no,no
+pool_6252,candidate,6252,2,natural,32.42651,35.254027,images/review/pool_6252.png,images/clip/pool_6252.png,a construction site,0.948,not_pool,maybe,0.656,no,no
+pool_6257,candidate,6257,2,natural,32.203979,35.041385,images/review/pool_6257.png,images/clip/pool_6257.png,a construction site,0.996,not_pool,no,0.846,no,no
+pool_6312,candidate,6312,2,urban,31.892447,35.174961,images/review/pool_6312.png,images/clip/pool_6312.png,a construction site,0.803,not_pool,,0.718,no,
+pool_6352,candidate,6352,2,urban,32.088923,35.179027,images/review/pool_6352.png,images/clip/pool_6352.png,trees,0.544,not_pool,,0.826,no,
+pool_6361,candidate,6361,2,natural,32.37958,35.081454,images/review/pool_6361.png,images/clip/pool_6361.png,a building roof,0.951,not_pool,no,0.87,no,no
+pool_6387,candidate,6387,3,infrastructure,32.009512,34.859885,images/review/pool_6387.png,images/clip/pool_6387.png,a concrete-lined reservoir,0.684,not_pool,,0.466,maybe,
+pool_6421,candidate,6421,2,natural,32.336532,35.019584,images/review/pool_6421.png,images/clip/pool_6421.png,a building roof,0.787,not_pool,,0.825,no,
+pool_6483,candidate,6483,3,natural,31.897355,35.063613,images/review/pool_6483.png,images/clip/pool_6483.png,a construction site,0.901,not_pool,,0.821,no,
+pool_6488,candidate,6488,2,natural,31.867226,35.168102,images/review/pool_6488.png,images/clip/pool_6488.png,a construction site,0.843,not_pool,,0.713,no,
+pool_6506,candidate,6506,3,agriculture,32.287922,34.964542,images/review/pool_6506.png,images/clip/pool_6506.png,a building roof,0.786,not_pool,,0.908,no,
+pool_6530,candidate,6530,2,agriculture,32.298342,34.931425,images/review/pool_6530.png,images/clip/pool_6530.png,a construction site,0.54,not_pool,no,0.706,no,no
+pool_6534,candidate,6534,2,natural,32.410248,35.228552,images/review/pool_6534.png,images/clip/pool_6534.png,a construction site,0.797,not_pool,,0.646,no,
+pool_6552,candidate,6552,3,industry,32.314861,34.869687,images/review/pool_6552.png,images/clip/pool_6552.png,a construction site,0.846,not_pool,no,0.604,no,no
+pool_6586,candidate,6586,4,natural,32.217592,35.107647,images/review/pool_6586.png,images/clip/pool_6586.png,a construction site,0.763,not_pool,,0.778,no,
+pool_6623,candidate,6623,2,agriculture,31.719016,34.745829,images/review/pool_6623.png,images/clip/pool_6623.png,a swimming pool,0.626,not_pool,maybe,0.261,maybe,maybe
+pool_6689,candidate,6689,4,park,31.949125,34.79798,images/review/pool_6689.png,images/clip/pool_6689.png,a construction site,0.663,not_pool,,0.399,maybe,
+pool_6701,candidate,6701,2,agriculture,32.31545,34.891972,images/review/pool_6701.png,images/clip/pool_6701.png,solar panels,0.868,not_pool,,0.745,no,
+pool_6702,candidate,6702,2,natural,31.70804,35.112178,images/review/pool_6702.png,images/clip/pool_6702.png,trees,0.215,pool,no,0.79,no,no
+pool_6771,candidate,6771,3,natural,32.273401,34.980375,images/review/pool_6771.png,images/clip/pool_6771.png,a quarry,0.639,not_pool,maybe,0.288,maybe,maybe
+pool_6919,candidate,6919,3,agriculture,32.010867,34.927137,images/review/pool_6919.png,images/clip/pool_6919.png,a construction site,0.979,not_pool,,0.794,no,
+pool_6949,candidate,6949,2,agriculture,31.659696,34.760169,images/review/pool_6949.png,images/clip/pool_6949.png,a construction site,0.958,not_pool,,0.824,no,
+pool_6987,candidate,6987,2,agriculture,32.199939,34.966541,images/review/pool_6987.png,images/clip/pool_6987.png,an agricultural field,0.408,pool,,0.754,no,
+pool_6988,candidate,6988,2,natural,32.197236,35.035657,images/review/pool_6988.png,images/clip/pool_6988.png,a construction site,0.908,not_pool,,0.745,no,
+pool_6989,candidate,6989,2,natural,32.196751,35.034868,images/review/pool_6989.png,images/clip/pool_6989.png,a construction site,0.987,not_pool,,0.799,no,
+pool_7005,candidate,7005,3,rural_settlement,31.843634,34.917336,images/review/pool_7005.png,images/clip/pool_7005.png,shade nets,0.868,not_pool,,0.686,no,
+pool_7052,candidate,7052,3,natural,31.89752,35.158364,images/review/pool_7052.png,images/clip/pool_7052.png,a construction site,0.843,not_pool,,0.592,no,
+pool_7097,candidate,7097,3,natural,32.388894,35.065313,images/review/pool_7097.png,images/clip/pool_7097.png,an agricultural field,0.305,pool,,0.857,no,
+pool_7101,candidate,7101,3,natural,32.385761,35.06526,images/review/pool_7101.png,images/clip/pool_7101.png,a building roof,0.889,not_pool,,0.878,no,
+pool_7115,candidate,7115,4,water_infra,32.636087,35.211713,images/review/pool_7115.png,images/clip/pool_7115.png,a pond with water,0.255,pool,,0.365,maybe,
+pool_7199,candidate,7199,3,natural,32.127774,35.010751,images/review/pool_7199.png,images/clip/pool_7199.png,a construction site,0.945,not_pool,no,0.816,no,no
+pool_7200,candidate,7200,2,urban,32.113458,35.042282,images/review/pool_7200.png,images/clip/pool_7200.png,a construction site,0.968,not_pool,no,0.85,no,no
+pool_7248,candidate,7248,2,agriculture,32.448816,34.998064,images/review/pool_7248.png,images/clip/pool_7248.png,a wetland,0.132,pool,,0.289,maybe,
+pool_7341,candidate,7341,2,agriculture,31.779122,34.716269,images/review/pool_7341.png,images/clip/pool_7341.png,trees,0.171,pool,,0.376,maybe,
+pool_7357,candidate,7357,4,natural,32.059438,34.963324,images/review/pool_7357.png,images/clip/pool_7357.png,a wetland,0.396,pool,maybe,0.26,maybe,maybe
+pool_7365,candidate,7365,5,quarry,32.016704,34.970983,images/review/pool_7365.png,images/clip/pool_7365.png,a construction site,0.866,not_pool,,0.452,maybe,
+pool_7385,candidate,7385,3,natural,32.175922,34.995719,images/review/pool_7385.png,images/clip/pool_7385.png,a construction site,0.961,not_pool,no,0.791,no,no
+pool_7453,candidate,7453,4,agriculture,32.115586,34.945405,images/review/pool_7453.png,images/clip/pool_7453.png,a quarry,0.634,not_pool,,0.451,maybe,
+pool_7477,candidate,7477,2,natural,32.30813,35.054408,images/review/pool_7477.png,images/clip/pool_7477.png,a building roof,0.99,not_pool,,0.903,no,
+pool_7517,candidate,7517,3,agriculture,31.729342,34.871599,images/review/pool_7517.png,images/clip/pool_7517.png,solar panels,0.884,not_pool,,0.679,no,
+pool_7639,candidate,7639,3,urban,32.18052,35.05997,images/review/pool_7639.png,images/clip/pool_7639.png,a building roof,0.978,not_pool,,0.852,no,
+pool_7641,candidate,7641,4,natural,32.3217,35.084115,images/review/pool_7641.png,images/clip/pool_7641.png,solar panels,0.97,not_pool,,0.662,no,
+pool_7642,candidate,7642,3,natural,32.240161,35.195684,images/review/pool_7642.png,images/clip/pool_7642.png,a building roof,0.802,not_pool,,0.663,no,
+pool_7651,candidate,7651,2,urban,31.691382,34.565523,images/review/pool_7651.png,images/clip/pool_7651.png,a quarry,0.399,pool,no,0.36,maybe,maybe
+pool_7696,candidate,7696,2,urban,31.885083,35.047676,images/review/pool_7696.png,images/clip/pool_7696.png,a construction site,0.813,not_pool,,0.756,no,
+pool_7744,candidate,7744,2,urban,32.432511,35.075192,images/review/pool_7744.png,images/clip/pool_7744.png,a construction site,0.941,not_pool,no,0.803,no,no
+pool_7752,candidate,7752,2,urban,32.080347,35.182232,images/review/pool_7752.png,images/clip/pool_7752.png,a construction site,0.986,not_pool,,0.757,no,
+pool_7779,candidate,7779,2,agriculture,31.735806,34.762167,images/review/pool_7779.png,images/clip/pool_7779.png,a paved road,0.56,not_pool,no,0.563,no,no
+pool_7797,candidate,7797,2,natural,32.18438,35.134322,images/review/pool_7797.png,images/clip/pool_7797.png,a construction site,0.707,not_pool,,0.346,maybe,
+pool_7929,candidate,7929,2,agriculture,31.635852,34.750225,images/review/pool_7929.png,images/clip/pool_7929.png,a construction site,0.625,not_pool,,0.613,no,
+pool_7930,candidate,7930,2,agriculture,31.635323,34.750194,images/review/pool_7930.png,images/clip/pool_7930.png,a paved plaza,0.893,not_pool,,0.621,no,
+pool_7943,candidate,7943,4,natural,31.600121,34.508262,images/review/pool_7943.png,images/clip/pool_7943.png,a pond with water,0.156,pool,,0.24,maybe,
+pool_8078,candidate,8078,5,natural,32.233235,34.826084,images/review/pool_8078.png,images/clip/pool_8078.png,a wetland,0.531,not_pool,maybe,0.487,maybe,no
+pool_8149,candidate,8149,2,urban,32.118899,34.782961,images/review/pool_8149.png,images/clip/pool_8149.png,trees,0.125,pool,maybe,0.192,maybe,maybe
+pool_8185,candidate,8185,4,agriculture,32.270832,34.852067,images/review/pool_8185.png,images/clip/pool_8185.png,trees,0.17,pool,maybe,0.365,maybe,maybe
+pool_8211,candidate,8211,3,agriculture,31.898041,34.858672,images/review/pool_8211.png,images/clip/pool_8211.png,a building roof,0.75,not_pool,,0.812,no,
+pool_8222,candidate,8222,2,natural,32.364288,35.247857,images/review/pool_8222.png,images/clip/pool_8222.png,a construction site,0.976,not_pool,,0.803,no,
+pool_8269,candidate,8269,2,agriculture,32.326198,35.010855,images/review/pool_8269.png,images/clip/pool_8269.png,a paved road,0.917,not_pool,,0.56,no,
+pool_8313,candidate,8313,2,agriculture,31.789266,34.77227,images/review/pool_8313.png,images/clip/pool_8313.png,an agricultural field,0.095,pool,no,0.677,no,no
+pool_8349,candidate,8349,3,agriculture,32.292783,34.931184,images/review/pool_8349.png,images/clip/pool_8349.png,shade nets,0.527,not_pool,,0.507,no,
+pool_8381,candidate,8381,2,natural,32.404816,35.079934,images/review/pool_8381.png,images/clip/pool_8381.png,a building roof,0.943,not_pool,,0.829,no,
+pool_8384,candidate,8384,2,urban,32.338698,34.914815,images/review/pool_8384.png,images/clip/pool_8384.png,a wetland,0.064,pool,,0.285,maybe,
+pool_8443,candidate,8443,5,agriculture,31.780436,34.727455,images/review/pool_8443.png,images/clip/pool_8443.png,a quarry,0.443,pool,,0.358,maybe,
+pool_8524,candidate,8524,2,natural,32.393715,35.063362,images/review/pool_8524.png,images/clip/pool_8524.png,a building roof,0.881,not_pool,,0.773,no,
+pool_8534,candidate,8534,2,water_infra,32.474904,34.926215,images/review/pool_8534.png,images/clip/pool_8534.png,trees,0.112,pool,,0.23,maybe,
+pool_8535,candidate,8535,2,water_infra,32.471117,34.926713,images/review/pool_8535.png,images/clip/pool_8535.png,trees,0.34,pool,maybe,0.368,maybe,maybe
+pool_8559,candidate,8559,4,agriculture,31.832738,34.827019,images/review/pool_8559.png,images/clip/pool_8559.png,a pond with water,0.556,not_pool,,0.795,no,
+pool_8576,candidate,8576,2,natural,32.447489,35.212945,images/review/pool_8576.png,images/clip/pool_8576.png,a construction site,0.642,not_pool,,0.724,no,
+pool_8577,candidate,8577,2,natural,32.360969,35.063335,images/review/pool_8577.png,images/clip/pool_8577.png,a construction site,0.672,not_pool,,0.707,no,
+pool_8630,candidate,8630,2,agriculture,31.832224,34.845822,images/review/pool_8630.png,images/clip/pool_8630.png,trees,0.334,pool,maybe,0.654,no,no
+pool_8687,candidate,8687,3,infrastructure,31.963101,34.765768,images/review/pool_8687.png,images/clip/pool_8687.png,a paved road,0.694,not_pool,,0.465,maybe,
+pool_8757,candidate,8757,2,agriculture,31.772377,34.700259,images/review/pool_8757.png,images/clip/pool_8757.png,a pond with water,0.159,pool,,0.468,maybe,
+pool_8799,candidate,8799,2,urban,32.330424,35.113435,images/review/pool_8799.png,images/clip/pool_8799.png,trees,0.584,not_pool,,0.764,no,
+pool_8801,candidate,8801,2,natural,32.25475,35.193633,images/review/pool_8801.png,images/clip/pool_8801.png,a construction site,0.778,not_pool,,0.753,no,
+pool_8812,candidate,8812,2,agriculture,31.542958,34.61479,images/review/pool_8812.png,images/clip/pool_8812.png,a pond with water,0.481,pool,no,0.548,no,no
+pool_8817,candidate,8817,2,natural,31.550299,34.883819,images/review/pool_8817.png,images/clip/pool_8817.png,trees,0.324,pool,no,0.539,no,maybe
+pool_8828,candidate,8828,2,natural,31.720834,34.900185,images/review/pool_8828.png,images/clip/pool_8828.png,a pond with water,0.209,pool,,0.329,maybe,
+pool_8885,candidate,8885,2,natural,32.173168,34.968637,images/review/pool_8885.png,images/clip/pool_8885.png,a building roof,0.913,not_pool,,0.816,no,
+pool_8911,candidate,8911,2,urban,31.936211,34.873404,images/review/pool_8911.png,images/clip/pool_8911.png,trees,0.193,pool,no,0.702,no,no
+pool_8945,candidate,8945,5,industry,31.627811,34.552431,images/review/pool_8945.png,images/clip/pool_8945.png,a wetland,0.187,pool,,0.43,maybe,
+pool_8946,candidate,8946,3,industry,31.627297,34.546728,images/review/pool_8946.png,images/clip/pool_8946.png,a pond with water,0.277,pool,,0.248,maybe,
+pool_8948,candidate,8948,2,agriculture,31.479651,34.547947,images/review/pool_8948.png,images/clip/pool_8948.png,a pond with water,0.391,pool,,0.486,maybe,
+pool_9182,candidate,9182,2,agriculture,32.48942,35.292451,images/review/pool_9182.png,images/clip/pool_9182.png,trees,0.203,pool,,0.735,no,
+pool_9194,candidate,9194,2,urban,32.302615,35.033045,images/review/pool_9194.png,images/clip/pool_9194.png,a construction site,0.794,not_pool,,0.778,no,
+pool_9196,candidate,9196,2,natural,32.250514,34.984024,images/review/pool_9196.png,images/clip/pool_9196.png,a construction site,0.518,not_pool,,0.269,maybe,
+pool_9235,candidate,9235,4,urban,32.11006,35.054814,images/review/pool_9235.png,images/clip/pool_9235.png,a construction site,0.96,not_pool,maybe,0.83,no,no
+pool_9267,candidate,9267,4,agriculture,32.274119,34.904608,images/review/pool_9267.png,images/clip/pool_9267.png,a quarry,0.316,pool,maybe,0.223,maybe,maybe
+pool_9299,candidate,9299,2,natural,31.589887,35.021231,images/review/pool_9299.png,images/clip/pool_9299.png,a building roof,0.779,not_pool,,0.823,no,
+pool_9321,candidate,9321,3,park,32.106541,34.828877,images/review/pool_9321.png,images/clip/pool_9321.png,a construction site,0.747,not_pool,no,0.717,no,no
+pool_9327,candidate,9327,2,industry,32.101721,34.843732,images/review/pool_9327.png,images/clip/pool_9327.png,a construction site,0.692,not_pool,,0.437,maybe,
+pool_9354,candidate,9354,3,agriculture,32.657867,35.197559,images/review/pool_9354.png,images/clip/pool_9354.png,a pond with water,0.555,not_pool,,0.651,no,
+pool_9374,candidate,9374,3,natural,32.33131,35.069386,images/review/pool_9374.png,images/clip/pool_9374.png,a construction site,0.975,not_pool,,0.808,no,
+pool_9439,candidate,9439,3,natural,32.077776,34.955171,images/review/pool_9439.png,images/clip/pool_9439.png,bare soil,0.448,pool,,0.189,maybe,
+pool_9454,candidate,9454,2,quarry,32.792074,35.208307,images/review/pool_9454.png,images/clip/pool_9454.png,grassland or shrubland,0.379,pool,,0.246,maybe,
+pool_9464,candidate,9464,5,quarry,31.903907,34.931607,images/review/pool_9464.png,images/clip/pool_9464.png,a wetland,0.322,pool,maybe,0.254,maybe,maybe
+pool_9475,candidate,9475,2,natural,32.222268,34.952033,images/review/pool_9475.png,images/clip/pool_9475.png,a wetland,0.108,pool,maybe,0.267,maybe,maybe
+pool_9476,candidate,9476,2,natural,32.179331,35.031387,images/review/pool_9476.png,images/clip/pool_9476.png,a construction site,0.719,not_pool,,0.765,no,
+pool_9518,candidate,9518,2,agriculture,32.60035,34.943729,images/review/pool_9518.png,images/clip/pool_9518.png,a construction site,0.705,not_pool,,0.63,no,
+pool_9522,candidate,9522,3,urban,32.496516,35.031427,images/review/pool_9522.png,images/clip/pool_9522.png,a construction site,0.98,not_pool,,0.766,no,
+pool_9613,candidate,9613,2,agriculture,32.468277,35.022828,images/review/pool_9613.png,images/clip/pool_9613.png,a pond with water,0.249,pool,no,0.686,no,no
+pool_9629,candidate,9629,3,natural,32.404297,35.08196,images/review/pool_9629.png,images/clip/pool_9629.png,a building roof,0.769,not_pool,,0.786,no,
+pool_9782,candidate,9782,2,urban,31.639143,34.558169,images/review/pool_9782.png,images/clip/pool_9782.png,a wetland,0.116,pool,,0.362,maybe,
+pool_9815,candidate,9815,3,agriculture,31.593874,34.596622,images/review/pool_9815.png,images/clip/pool_9815.png,a quarry,0.43,pool,,0.25,maybe,
+pool_9888,candidate,9888,2,natural,32.371583,35.059225,images/review/pool_9888.png,images/clip/pool_9888.png,an agricultural field,0.413,pool,,0.873,no,
+pool_9978,candidate,9978,2,agriculture,31.781008,34.732905,images/review/pool_9978.png,images/clip/pool_9978.png,trees,0.197,pool,no,0.398,maybe,maybe
+pool_10081,candidate,10081,3,natural,32.22679,34.973755,images/review/pool_10081.png,images/clip/pool_10081.png,grassland or shrubland,0.26,pool,,0.315,maybe,
+pool_10089,candidate,10089,2,agriculture,32.495439,35.276343,images/review/pool_10089.png,images/clip/pool_10089.png,a swimming pool,0.932,not_pool,,0.705,no,
+pool_10095,candidate,10095,2,urban,32.689554,35.079613,images/review/pool_10095.png,images/clip/pool_10095.png,a quarry,0.377,pool,,0.295,maybe,
+pool_10108,candidate,10108,3,urban,32.500541,35.080526,images/review/pool_10108.png,images/clip/pool_10108.png,trees,0.583,not_pool,,0.827,no,
+pool_10115,candidate,10115,3,agriculture,32.319689,35.017448,images/review/pool_10115.png,images/clip/pool_10115.png,a construction site,0.799,not_pool,,0.707,no,
+pool_10117,candidate,10117,2,agriculture,32.319033,35.01659,images/review/pool_10117.png,images/clip/pool_10117.png,solar panels,0.957,not_pool,no,0.829,no,no
+pool_10314,candidate,10314,2,natural,32.428855,34.896135,images/review/pool_10314.png,images/clip/pool_10314.png,trees,0.025,pool,maybe,0.284,maybe,maybe
+pool_10317,candidate,10317,2,natural,32.426933,34.896188,images/review/pool_10317.png,images/clip/pool_10317.png,trees,0.013,pool,,0.279,maybe,
+pool_10319,candidate,10319,5,natural,32.411329,34.89971,images/review/pool_10319.png,images/clip/pool_10319.png,a wetland,0.335,pool,,0.287,maybe,
+pool_10508,candidate,10508,5,quarry,32.010457,34.979325,images/review/pool_10508.png,images/clip/pool_10508.png,a pond with water,0.263,pool,maybe,0.228,maybe,maybe
+pool_10547,candidate,10547,3,urban,31.932996,35.050747,images/review/pool_10547.png,images/clip/pool_10547.png,a construction site,0.966,not_pool,no,0.798,no,no
+pool_10573,candidate,10573,2,agriculture,31.797848,34.727704,images/review/pool_10573.png,images/clip/pool_10573.png,trees,0.523,not_pool,,0.67,no,
+pool_10593,candidate,10593,5,urban,31.588084,34.704751,images/review/pool_10593.png,images/clip/pool_10593.png,an agricultural field,0.205,pool,,0.55,no,
+pool_10595,candidate,10595,2,agriculture,31.543893,34.806181,images/review/pool_10595.png,images/clip/pool_10595.png,an agricultural field,0.065,pool,,0.674,no,
+pool_10608,candidate,10608,2,agriculture,31.681939,34.631802,images/review/pool_10608.png,images/clip/pool_10608.png,a swimming pool,0.99,not_pool,,0.766,no,
+pool_10813,candidate,10813,3,natural,31.927194,35.0513,images/review/pool_10813.png,images/clip/pool_10813.png,trees,0.203,pool,maybe,0.293,maybe,maybe
+pool_10819,candidate,10819,3,urban,31.905585,34.987892,images/review/pool_10819.png,images/clip/pool_10819.png,a construction site,0.968,not_pool,,0.751,no,
+pool_10831,candidate,10831,2,rural_settlement,31.831234,34.881609,images/review/pool_10831.png,images/clip/pool_10831.png,trees,0.5,not_pool,no,0.843,no,no
+pool_10860,candidate,10860,2,agriculture,31.547435,34.851991,images/review/pool_10860.png,images/clip/pool_10860.png,an agricultural field,0.043,pool,no,0.64,no,no
+pool_10894,candidate,10894,2,urban,32.483827,34.917681,images/review/pool_10894.png,images/clip/pool_10894.png,a quarry,0.847,not_pool,,0.264,maybe,
+pool_10919,candidate,10919,3,natural,32.035735,34.822125,images/review/pool_10919.png,images/clip/pool_10919.png,a wetland,0.05,pool,,0.261,maybe,
+pool_10960,candidate,10960,2,urban,32.017236,34.818761,images/review/pool_10960.png,images/clip/pool_10960.png,a paved road,0.607,not_pool,maybe,0.381,maybe,maybe
+pool_11028,candidate,11028,3,agriculture,31.692183,34.707257,images/review/pool_11028.png,images/clip/pool_11028.png,a swimming pool,0.941,not_pool,,0.724,no,
+pool_11152,candidate,11152,3,natural,32.114046,35.00251,images/review/pool_11152.png,images/clip/pool_11152.png,trees,0.473,pool,no,0.881,no,no
+pool_11179,candidate,11179,2,quarry,32.019651,34.971872,images/review/pool_11179.png,images/clip/pool_11179.png,a pond with water,0.12,pool,,0.372,maybe,
+pool_11243,candidate,11243,3,agriculture,31.754901,34.830554,images/review/pool_11243.png,images/clip/pool_11243.png,an agricultural field,0.128,pool,,0.564,no,
+pool_11392,candidate,11392,2,urban,31.95245,34.885534,images/review/pool_11392.png,images/clip/pool_11392.png,a construction site,0.889,not_pool,,0.642,no,
+pool_11522,candidate,11522,3,agriculture,32.297298,34.923363,images/review/pool_11522.png,images/clip/pool_11522.png,an agricultural field,0.295,pool,,0.585,no,
+pool_11648,candidate,11648,4,urban,31.936905,34.827183,images/review/pool_11648.png,images/clip/pool_11648.png,a playground,0.961,not_pool,no,0.686,no,no
+pool_11689,candidate,11689,2,urban,31.700025,34.97247,images/review/pool_11689.png,images/clip/pool_11689.png,a construction site,0.954,not_pool,,0.872,no,
+pool_11717,candidate,11717,3,natural,31.505363,34.649223,images/review/pool_11717.png,images/clip/pool_11717.png,a swimming pool,0.666,not_pool,,0.451,maybe,
+pool_11749,candidate,11749,2,agriculture,32.128133,34.950473,images/review/pool_11749.png,images/clip/pool_11749.png,a construction site,0.769,not_pool,,0.714,no,
+pool_11784,candidate,11784,3,urban,32.431531,35.075721,images/review/pool_11784.png,images/clip/pool_11784.png,a construction site,0.922,not_pool,,0.777,no,
+pool_11818,candidate,11818,2,natural,32.211901,34.82315,images/review/pool_11818.png,images/clip/pool_11818.png,bare soil,0.328,pool,maybe,0.27,maybe,maybe
+pool_11820,candidate,11820,3,natural,32.186821,34.98938,images/review/pool_11820.png,images/clip/pool_11820.png,a building roof,0.671,not_pool,no,0.795,no,no
+pool_11944,candidate,11944,3,urban,31.807446,34.769329,images/review/pool_11944.png,images/clip/pool_11944.png,a construction site,0.88,not_pool,,0.782,no,
+pool_11966,candidate,11966,4,urban,31.58926,34.70527,images/review/pool_11966.png,images/clip/pool_11966.png,an agricultural field,0.479,pool,no,0.748,no,no
+pool_11967,candidate,11967,5,natural,31.57145,34.834681,images/review/pool_11967.png,images/clip/pool_11967.png,an agricultural field,0.262,pool,,0.612,no,
+pool_12059,candidate,12059,4,agriculture,32.315538,35.016469,images/review/pool_12059.png,images/clip/pool_12059.png,a pond with water,0.603,not_pool,,0.662,no,
+pool_12093,candidate,12093,4,natural,32.212817,35.119932,images/review/pool_12093.png,images/clip/pool_12093.png,a construction site,0.799,not_pool,no,0.792,no,no
+pool_12136,candidate,12136,3,natural,31.934209,35.05334,images/review/pool_12136.png,images/clip/pool_12136.png,a construction site,0.965,not_pool,,0.806,no,
+pool_12159,candidate,12159,2,agriculture,31.897142,34.902863,images/review/pool_12159.png,images/clip/pool_12159.png,a construction site,0.802,not_pool,no,0.809,no,no
+pool_12232,candidate,12232,2,urban,32.007997,34.738177,images/review/pool_12232.png,images/clip/pool_12232.png,a construction site,0.69,not_pool,,0.547,no,
+pool_12276,candidate,12276,4,agriculture,31.908315,34.884186,images/review/pool_12276.png,images/clip/pool_12276.png,an agricultural field,0.266,pool,,0.539,no,
+pool_12345,candidate,12345,2,urban,32.129706,35.021513,images/review/pool_12345.png,images/clip/pool_12345.png,a construction site,0.9,not_pool,,0.821,no,
+pool_12385,candidate,12385,3,infrastructure,31.960676,34.735423,images/review/pool_12385.png,images/clip/pool_12385.png,a construction site,0.768,not_pool,maybe,0.448,maybe,no
+pool_12390,candidate,12390,3,natural,31.94435,34.914929,images/review/pool_12390.png,images/clip/pool_12390.png,a construction site,0.548,not_pool,no,0.714,no,no
+pool_12399,candidate,12399,5,natural,31.904466,34.923168,images/review/pool_12399.png,images/clip/pool_12399.png,trees,0.308,pool,,0.387,maybe,
+pool_12436,candidate,12436,4,urban,31.79631,34.668574,images/review/pool_12436.png,images/clip/pool_12436.png,a construction site,0.475,pool,no,0.724,no,no
+pool_12457,candidate,12457,2,industry,32.175929,34.949393,images/review/pool_12457.png,images/clip/pool_12457.png,a paved road,0.661,not_pool,,0.358,maybe,
+pool_12472,candidate,12472,2,natural,32.091049,34.933616,images/review/pool_12472.png,images/clip/pool_12472.png,a paved road,0.775,not_pool,,0.387,maybe,
+pool_12544,candidate,12544,4,agriculture,31.636829,34.748648,images/review/pool_12544.png,images/clip/pool_12544.png,a construction site,0.756,not_pool,,0.683,no,
+pool_12546,candidate,12546,4,agriculture,31.63522,34.748068,images/review/pool_12546.png,images/clip/pool_12546.png,a construction site,0.87,not_pool,,0.781,no,
+pool_12592,candidate,12592,3,agriculture,32.30072,34.934503,images/review/pool_12592.png,images/clip/pool_12592.png,a wetland,0.344,pool,,0.476,maybe,
+pool_12599,candidate,12599,5,agriculture,32.267586,34.871112,images/review/pool_12599.png,images/clip/pool_12599.png,solar panels,0.757,not_pool,no,0.762,no,no
+pool_12625,candidate,12625,2,urban,32.118505,34.788287,images/review/pool_12625.png,images/clip/pool_12625.png,a pond with water,0.43,pool,,0.634,no,
+pool_12663,candidate,12663,3,urban,32.03704,34.752698,images/review/pool_12663.png,images/clip/pool_12663.png,a swimming pool,0.845,not_pool,,0.823,no,
+pool_12723,candidate,12723,2,agriculture,31.622197,34.653631,images/review/pool_12723.png,images/clip/pool_12723.png,an agricultural field,0.044,pool,maybe,0.453,maybe,maybe
+pool_12746,candidate,12746,2,infrastructure,31.635587,34.535814,images/review/pool_12746.png,images/clip/pool_12746.png,a construction site,0.958,not_pool,,0.743,no,
+pool_12749,candidate,12749,2,natural,32.376996,34.891402,images/review/pool_12749.png,images/clip/pool_12749.png,an agricultural field,0.111,pool,,0.781,no,
+pool_12756,candidate,12756,3,urban,32.105731,34.942641,images/review/pool_12756.png,images/clip/pool_12756.png,a paved plaza,0.926,not_pool,,0.52,no,
+pool_12758,candidate,12758,2,urban,32.105082,34.944838,images/review/pool_12758.png,images/clip/pool_12758.png,a quarry,0.693,not_pool,,0.399,maybe,
+pool_12808,candidate,12808,2,natural,32.768738,35.081639,images/review/pool_12808.png,images/clip/pool_12808.png,a pond with water,0.094,pool,maybe,0.291,maybe,maybe
+pool_12828,candidate,12828,3,natural,32.32184,35.033974,images/review/pool_12828.png,images/clip/pool_12828.png,a building roof,0.909,not_pool,,0.784,no,
+pool_12966,candidate,12966,5,industry,31.919385,34.896837,images/review/pool_12966.png,images/clip/pool_12966.png,a construction site,0.848,not_pool,maybe,0.555,no,no
+pool_13047,candidate,13047,2,natural,32.011897,34.915198,images/review/pool_13047.png,images/clip/pool_13047.png,a pond with water,0.214,pool,no,0.628,no,no
+pool_13231,candidate,13231,2,agriculture,32.331044,34.896162,images/review/pool_13231.png,images/clip/pool_13231.png,solar panels,0.9,not_pool,no,0.851,no,no
+pool_13421,candidate,13421,4,urban,32.386597,35.068778,images/review/pool_13421.png,images/clip/pool_13421.png,an agricultural field,0.429,pool,no,0.842,no,no
+pool_13582,candidate,13582,3,quarry,32.802955,35.215441,images/review/pool_13582.png,images/clip/pool_13582.png,a paved road,0.853,not_pool,,0.291,maybe,
+pool_13611,candidate,13611,5,agriculture,32.293569,35.010679,images/review/pool_13611.png,images/clip/pool_13611.png,trees,0.221,pool,maybe,0.385,maybe,maybe
+pool_13722,candidate,13722,3,agriculture,32.269159,34.874036,images/review/pool_13722.png,images/clip/pool_13722.png,solar panels,0.69,not_pool,no,0.748,no,no
+pool_13739,candidate,13739,2,natural,32.160673,35.014388,images/review/pool_13739.png,images/clip/pool_13739.png,a concrete-lined reservoir,0.737,not_pool,,0.614,no,
+pool_13870,candidate,13870,2,agriculture,31.830796,34.844291,images/review/pool_13870.png,images/clip/pool_13870.png,a construction site,0.802,not_pool,no,0.764,no,no
+pool_13875,candidate,13875,2,agriculture,31.804627,34.800098,images/review/pool_13875.png,images/clip/pool_13875.png,an agricultural field,0.221,pool,maybe,0.667,no,no
+pool_13876,candidate,13876,2,agriculture,31.804518,34.799292,images/review/pool_13876.png,images/clip/pool_13876.png,a wetland,0.419,pool,no,0.603,no,no
+pool_13884,candidate,13884,4,agriculture,31.758336,34.832222,images/review/pool_13884.png,images/clip/pool_13884.png,an agricultural field,0.258,pool,,0.641,no,
+pool_13892,candidate,13892,2,agriculture,31.732583,34.874138,images/review/pool_13892.png,images/clip/pool_13892.png,a construction site,0.878,not_pool,no,0.606,no,no
+pool_13909,candidate,13909,5,agriculture,31.728853,34.651019,images/review/pool_13909.png,images/clip/pool_13909.png,a construction site,0.859,not_pool,,0.732,no,
+pool_13930,candidate,13930,5,agriculture,32.194959,34.960712,images/review/pool_13930.png,images/clip/pool_13930.png,trees,0.59,not_pool,,0.702,no,
+pool_13935,candidate,13935,3,agriculture,32.191927,34.960346,images/review/pool_13935.png,images/clip/pool_13935.png,a construction site,0.709,not_pool,,0.839,no,
+pool_13939,candidate,13939,4,agriculture,32.188783,34.958682,images/review/pool_13939.png,images/clip/pool_13939.png,an agricultural field,0.152,pool,,0.772,no,
+pool_13944,candidate,13944,2,urban,32.177223,34.961468,images/review/pool_13944.png,images/clip/pool_13944.png,a construction site,0.959,not_pool,,0.851,no,
+pool_13952,candidate,13952,3,rural_settlement,32.077225,34.924466,images/review/pool_13952.png,images/clip/pool_13952.png,a swimming pool,0.995,not_pool,,0.752,no,
+pool_14072,candidate,14072,2,agriculture,31.761902,34.674799,images/review/pool_14072.png,images/clip/pool_14072.png,trees,0.509,not_pool,,0.706,no,
+pool_14170,candidate,14170,2,agriculture,32.713468,35.145824,images/review/pool_14170.png,images/clip/pool_14170.png,a pond with water,0.142,pool,,0.591,no,
+pool_14173,candidate,14173,2,agriculture,32.586681,34.974113,images/review/pool_14173.png,images/clip/pool_14173.png,solar panels,0.697,not_pool,,0.472,maybe,
+pool_14197,candidate,14197,3,natural,32.308599,35.061237,images/review/pool_14197.png,images/clip/pool_14197.png,a construction site,0.972,not_pool,,0.805,no,
+pool_14198,candidate,14198,2,agriculture,32.299646,35.015434,images/review/pool_14198.png,images/clip/pool_14198.png,solar panels,0.955,not_pool,,0.838,no,
+pool_14202,candidate,14202,2,natural,32.296473,35.028895,images/review/pool_14202.png,images/clip/pool_14202.png,trees,0.49,pool,,0.646,no,
+pool_14203,candidate,14203,4,urban,32.295835,35.032685,images/review/pool_14203.png,images/clip/pool_14203.png,a building roof,0.978,not_pool,,0.804,no,
+pool_14210,candidate,14210,2,agriculture,32.22964,34.898194,images/review/pool_14210.png,images/clip/pool_14210.png,a wetland,0.288,pool,maybe,0.286,maybe,maybe
+pool_14229,candidate,14229,2,industry,32.128325,34.86205,images/review/pool_14229.png,images/clip/pool_14229.png,a sports field,0.988,not_pool,,0.649,no,
+pool_14231,candidate,14231,3,industry,32.128064,34.862935,images/review/pool_14231.png,images/clip/pool_14231.png,a playground,0.955,not_pool,,0.433,maybe,
+pool_14272,candidate,14272,4,infrastructure,31.987567,34.741361,images/review/pool_14272.png,images/clip/pool_14272.png,a quarry,0.787,not_pool,,0.204,maybe,
+pool_14366,candidate,14366,2,agriculture,31.615276,34.683538,images/review/pool_14366.png,images/clip/pool_14366.png,an agricultural field,0.469,pool,,0.762,no,
+pool_14367,candidate,14367,4,agriculture,31.610868,34.723055,images/review/pool_14367.png,images/clip/pool_14367.png,an agricultural field,0.493,pool,no,0.759,no,no
+pool_14409,candidate,14409,4,natural,32.380038,35.064897,images/review/pool_14409.png,images/clip/pool_14409.png,a building roof,0.661,not_pool,,0.783,no,
+pool_14412,candidate,14412,2,urban,32.437633,35.076919,images/review/pool_14412.png,images/clip/pool_14412.png,a construction site,0.896,not_pool,no,0.846,no,no
+pool_14429,candidate,14429,3,agriculture,32.251775,34.945921,images/review/pool_14429.png,images/clip/pool_14429.png,an agricultural field,0.029,pool,,0.625,no,
+pool_14467,candidate,14467,3,urban,32.082294,34.986808,images/review/pool_14467.png,images/clip/pool_14467.png,a construction site,0.876,not_pool,,0.637,no,
+pool_14493,candidate,14493,2,agriculture,31.984702,34.84123,images/review/pool_14493.png,images/clip/pool_14493.png,a paved road,0.812,not_pool,,0.64,no,
+pool_14609,candidate,14609,3,natural,32.111904,34.86372,images/review/pool_14609.png,images/clip/pool_14609.png,trees,0.309,pool,,0.549,no,
+pool_14624,candidate,14624,3,industry,32.101938,34.844687,images/review/pool_14624.png,images/clip/pool_14624.png,a paved road,0.918,not_pool,,0.668,no,
+pool_14642,candidate,14642,2,agriculture,31.753257,34.756063,images/review/pool_14642.png,images/clip/pool_14642.png,an agricultural field,0.044,pool,,0.75,no,
+pool_14650,candidate,14650,2,quarry,32.60534,34.970909,images/review/pool_14650.png,images/clip/pool_14650.png,a wetland,0.157,pool,maybe,0.222,maybe,maybe
+pool_14651,candidate,14651,2,agriculture,32.592272,35.056674,images/review/pool_14651.png,images/clip/pool_14651.png,a pond with water,0.465,pool,maybe,0.355,maybe,maybe
+pool_14669,candidate,14669,2,urban,32.312847,34.949552,images/review/pool_14669.png,images/clip/pool_14669.png,a construction site,0.993,not_pool,,0.802,no,
+pool_14734,candidate,14734,2,quarry,32.014182,34.98,images/review/pool_14734.png,images/clip/pool_14734.png,a pond with water,0.412,pool,maybe,0.264,maybe,maybe
+pool_14844,candidate,14844,3,agriculture,32.274808,34.896904,images/review/pool_14844.png,images/clip/pool_14844.png,bare soil,0.184,pool,maybe,0.355,maybe,maybe
+pool_14845,candidate,14845,5,agriculture,32.273431,34.896851,images/review/pool_14845.png,images/clip/pool_14845.png,an agricultural field,0.1,pool,maybe,0.287,maybe,maybe
+pool_14859,candidate,14859,2,natural,32.19275,34.990444,images/review/pool_14859.png,images/clip/pool_14859.png,a construction site,0.962,not_pool,no,0.765,no,no
+pool_14873,candidate,14873,3,agriculture,32.133143,34.96166,images/review/pool_14873.png,images/clip/pool_14873.png,a construction site,0.761,not_pool,,0.676,no,
+pool_14886,candidate,14886,4,agriculture,32.110769,34.954128,images/review/pool_14886.png,images/clip/pool_14886.png,a construction site,0.726,not_pool,no,0.603,no,no
+pool_14953,candidate,14953,4,agriculture,31.914424,34.821055,images/review/pool_14953.png,images/clip/pool_14953.png,a wetland,0.44,pool,,0.252,maybe,
+pool_15086,candidate,15086,2,agriculture,31.757626,34.734443,images/review/pool_15086.png,images/clip/pool_15086.png,a building roof,0.64,not_pool,no,0.777,no,no
+pool_15095,candidate,15095,5,agriculture,31.754516,34.732131,images/review/pool_15095.png,images/clip/pool_15095.png,a building roof,0.62,not_pool,,0.739,no,
+pool_15231,candidate,15231,2,natural,32.3449,35.067702,images/review/pool_15231.png,images/clip/pool_15231.png,a construction site,0.859,not_pool,,0.745,no,
+pool_15232,candidate,15232,2,natural,32.336085,35.025067,images/review/pool_15232.png,images/clip/pool_15232.png,a construction site,0.842,not_pool,,0.828,no,
+pool_15388,candidate,15388,5,natural,31.709364,34.930786,images/review/pool_15388.png,images/clip/pool_15388.png,a paved plaza,0.745,not_pool,,0.59,no,
+pool_15470,candidate,15470,3,natural,32.189721,34.993112,images/review/pool_15470.png,images/clip/pool_15470.png,a construction site,0.905,not_pool,,0.768,no,
+pool_15568,candidate,15568,2,natural,31.908277,35.041406,images/review/pool_15568.png,images/clip/pool_15568.png,a pond with water,0.607,not_pool,,0.793,no,
+pool_15601,candidate,15601,4,agriculture,31.753108,34.721061,images/review/pool_15601.png,images/clip/pool_15601.png,a quarry,0.58,not_pool,no,0.336,maybe,maybe
+pool_15662,candidate,15662,2,natural,32.228886,34.973482,images/review/pool_15662.png,images/clip/pool_15662.png,a construction site,0.562,not_pool,,0.67,no,
+pool_15663,candidate,15663,2,natural,32.228718,34.973973,images/review/pool_15663.png,images/clip/pool_15663.png,an agricultural field,0.471,pool,,0.788,no,
+pool_15707,candidate,15707,2,urban,32.328084,35.035665,images/review/pool_15707.png,images/clip/pool_15707.png,a construction site,0.74,not_pool,,0.832,no,
+pool_15768,candidate,15768,2,natural,32.060142,35.031782,images/review/pool_15768.png,images/clip/pool_15768.png,a construction site,0.971,not_pool,,0.816,no,
+pool_15841,candidate,15841,5,agriculture,31.558877,34.773624,images/review/pool_15841.png,images/clip/pool_15841.png,a pond with water,0.265,pool,,0.526,no,
+pool_15869,candidate,15869,2,rural_settlement,32.418334,35.007436,images/review/pool_15869.png,images/clip/pool_15869.png,an agricultural field,0.5,not_pool,,0.85,no,
+pool_15874,candidate,15874,5,quarry,31.908889,34.925092,images/review/pool_15874.png,images/clip/pool_15874.png,a quarry,0.81,not_pool,,0.223,maybe,
+pool_15876,candidate,15876,5,quarry,31.906594,34.929543,images/review/pool_15876.png,images/clip/pool_15876.png,a quarry,0.753,not_pool,maybe,0.225,maybe,maybe
+pool_15878,candidate,15878,2,quarry,31.905533,34.927838,images/review/pool_15878.png,images/clip/pool_15878.png,a construction site,0.666,not_pool,,0.228,maybe,
+pool_15881,candidate,15881,3,natural,31.904121,34.925125,images/review/pool_15881.png,images/clip/pool_15881.png,a pond with water,0.478,pool,,0.271,maybe,
+pool_15882,candidate,15882,2,quarry,31.903916,34.931654,images/review/pool_15882.png,images/clip/pool_15882.png,bare soil,0.556,not_pool,maybe,0.284,maybe,maybe
+pool_15894,candidate,15894,3,agriculture,31.740281,34.776461,images/review/pool_15894.png,images/clip/pool_15894.png,an agricultural field,0.017,pool,,0.673,no,
+pool_15897,candidate,15897,4,natural,31.723943,34.625965,images/review/pool_15897.png,images/clip/pool_15897.png,a quarry,0.529,not_pool,maybe,0.2,maybe,maybe
+pool_15900,candidate,15900,2,park,31.623845,34.769098,images/review/pool_15900.png,images/clip/pool_15900.png,a playground,0.984,not_pool,no,0.674,no,no
+pool_15925,candidate,15925,2,natural,32.38981,35.060145,images/review/pool_15925.png,images/clip/pool_15925.png,solar panels,0.453,pool,,0.852,no,
+pool_15928,candidate,15928,2,natural,32.332755,35.028127,images/review/pool_15928.png,images/clip/pool_15928.png,a construction site,0.888,not_pool,,0.821,no,
+pool_15967,candidate,15967,2,urban,32.170838,34.976307,images/review/pool_15967.png,images/clip/pool_15967.png,a construction site,0.579,not_pool,no,0.744,no,no
+pool_16066,candidate,16066,2,agriculture,31.785015,34.867987,images/review/pool_16066.png,images/clip/pool_16066.png,a pond with water,0.623,not_pool,,0.76,no,
+pool_16088,candidate,16088,4,agriculture,31.520301,34.936325,images/review/pool_16088.png,images/clip/pool_16088.png,a construction site,0.531,not_pool,,0.733,no,
+pool_16106,candidate,16106,2,natural,32.254558,34.848379,images/review/pool_16106.png,images/clip/pool_16106.png,a wetland,0.244,pool,,0.212,maybe,
+pool_16107,candidate,16107,5,natural,32.251848,34.85018,images/review/pool_16107.png,images/clip/pool_16107.png,an agricultural field,0.161,pool,,0.262,maybe,
+pool_16126,candidate,16126,3,industry,31.962746,34.892423,images/review/pool_16126.png,images/clip/pool_16126.png,a pond with water,0.522,not_pool,no,0.743,no,no
+pool_16147,candidate,16147,2,natural,31.962344,34.735491,images/review/pool_16147.png,images/clip/pool_16147.png,a wetland,0.291,pool,maybe,0.25,maybe,maybe
+pool_16155,candidate,16155,5,infrastructure,31.956077,34.749912,images/review/pool_16155.png,images/clip/pool_16155.png,a quarry,0.489,pool,maybe,0.238,maybe,maybe
+pool_16169,candidate,16169,5,industry,31.82338,34.662179,images/review/pool_16169.png,images/clip/pool_16169.png,trees,0.15,pool,,0.416,maybe,
+pool_16175,candidate,16175,2,urban,31.812097,34.639232,images/review/pool_16175.png,images/clip/pool_16175.png,trees,0.655,not_pool,,0.532,no,
+pool_16198,candidate,16198,2,agriculture,31.70179,34.729255,images/review/pool_16198.png,images/clip/pool_16198.png,a pond with water,0.15,pool,no,0.577,no,no
+pool_16201,candidate,16201,2,agriculture,31.700239,34.727571,images/review/pool_16201.png,images/clip/pool_16201.png,an agricultural field,0.283,pool,no,0.723,no,no
+pool_16211,candidate,16211,2,agriculture,31.680065,34.721024,images/review/pool_16211.png,images/clip/pool_16211.png,a pond with water,0.687,not_pool,,0.591,no,
+pool_16265,candidate,16265,3,urban,32.198297,34.968799,images/review/pool_16265.png,images/clip/pool_16265.png,a construction site,0.727,not_pool,no,0.858,no,no
+pool_16327,candidate,16327,5,agriculture,31.933789,34.822897,images/review/pool_16327.png,images/clip/pool_16327.png,a swimming pool,0.712,not_pool,,0.644,no,
+pool_16361,candidate,16361,2,agriculture,31.758806,34.835497,images/review/pool_16361.png,images/clip/pool_16361.png,an agricultural field,0.104,pool,,0.661,no,
+pool_16365,candidate,16365,4,agriculture,31.696279,34.675356,images/review/pool_16365.png,images/clip/pool_16365.png,a construction site,0.72,not_pool,,0.849,no,
+pool_16385,candidate,16385,3,park,32.130468,34.812307,images/review/pool_16385.png,images/clip/pool_16385.png,a wetland,0.163,pool,maybe,0.291,maybe,maybe
+pool_16386,candidate,16386,3,urban,32.128919,34.805321,images/review/pool_16386.png,images/clip/pool_16386.png,trees,0.285,pool,,0.173,maybe,
+pool_16439,candidate,16439,3,agriculture,32.689063,35.135163,images/review/pool_16439.png,images/clip/pool_16439.png,a pond with water,0.049,pool,maybe,0.302,maybe,maybe
+pool_16454,candidate,16454,2,natural,32.321885,35.023574,images/review/pool_16454.png,images/clip/pool_16454.png,a wetland,0.268,pool,no,0.667,no,no
+pool_16466,candidate,16466,2,natural,32.211331,35.006473,images/review/pool_16466.png,images/clip/pool_16466.png,a concrete-lined reservoir,0.982,not_pool,,0.646,no,
+pool_16478,candidate,16478,2,park,32.137497,34.817197,images/review/pool_16478.png,images/clip/pool_16478.png,a pond with water,0.091,pool,maybe,0.375,maybe,maybe
+pool_16550,candidate,16550,4,urban,31.93337,35.052036,images/review/pool_16550.png,images/clip/pool_16550.png,a construction site,0.961,not_pool,no,0.755,no,no
+pool_16576,candidate,16576,3,urban,31.855505,34.829455,images/review/pool_16576.png,images/clip/pool_16576.png,an agricultural field,0.162,pool,,0.562,no,
+pool_16615,candidate,16615,2,urban,32.005351,34.735969,images/review/pool_16615.png,images/clip/pool_16615.png,a paved plaza,0.758,not_pool,no,0.619,no,no
+pool_16637,candidate,16637,5,agriculture,32.280484,35.001075,images/review/pool_16637.png,images/clip/pool_16637.png,a swimming pool,0.898,not_pool,,0.69,no,
+pool_16779,candidate,16779,3,infrastructure,32.010637,34.857629,images/review/pool_16779.png,images/clip/pool_16779.png,trees,0.448,pool,,0.298,maybe,
+pool_16852,candidate,16852,2,agriculture,31.883834,34.779099,images/review/pool_16852.png,images/clip/pool_16852.png,a paved plaza,0.832,not_pool,,0.432,maybe,
+pool_16876,candidate,16876,3,natural,31.859034,34.75647,images/review/pool_16876.png,images/clip/pool_16876.png,an agricultural field,0.397,pool,,0.728,no,
+pool_16916,candidate,16916,3,natural,32.181067,35.053207,images/review/pool_16916.png,images/clip/pool_16916.png,a construction site,0.875,not_pool,,0.818,no,
+pool_16925,candidate,16925,2,urban,32.117286,35.1147,images/review/pool_16925.png,images/clip/pool_16925.png,a building roof,0.836,not_pool,,0.815,no,
+pool_16960,candidate,16960,2,rural_settlement,31.792167,34.800301,images/review/pool_16960.png,images/clip/pool_16960.png,a construction site,0.962,not_pool,no,0.635,no,no
+pool_17073,candidate,17073,2,quarry,31.91064,34.924471,images/review/pool_17073.png,images/clip/pool_17073.png,a quarry,0.615,not_pool,maybe,0.173,maybe,maybe
+pool_17074,candidate,17074,3,quarry,31.910064,34.930289,images/review/pool_17074.png,images/clip/pool_17074.png,a quarry,0.627,not_pool,maybe,0.206,maybe,maybe
+pool_17075,candidate,17075,5,quarry,31.910695,34.926572,images/review/pool_17075.png,images/clip/pool_17075.png,a quarry,0.769,not_pool,maybe,0.209,maybe,maybe
+pool_17076,candidate,17076,5,quarry,31.905361,34.926193,images/review/pool_17076.png,images/clip/pool_17076.png,trees,0.401,pool,,0.495,maybe,
+pool_17113,candidate,17113,2,urban,32.320171,35.040525,images/review/pool_17113.png,images/clip/pool_17113.png,trees,0.651,not_pool,,0.778,no,
+pool_17117,candidate,17117,2,agriculture,31.786451,34.86762,images/review/pool_17117.png,images/clip/pool_17117.png,a swimming pool,0.961,not_pool,,0.429,maybe,
+pool_17118,candidate,17118,2,agriculture,31.786052,34.871257,images/review/pool_17118.png,images/clip/pool_17118.png,a pond with water,0.165,pool,no,0.438,maybe,maybe
+pool_17120,candidate,17120,2,agriculture,31.783715,34.870419,images/review/pool_17120.png,images/clip/pool_17120.png,a pond with water,0.446,pool,,0.69,no,
+pool_17121,candidate,17121,2,agriculture,31.783419,34.868601,images/review/pool_17121.png,images/clip/pool_17121.png,a pond with water,0.559,not_pool,,0.802,no,
+pool_17140,candidate,17140,3,urban,32.189033,34.988486,images/review/pool_17140.png,images/clip/pool_17140.png,a construction site,0.99,not_pool,,0.862,no,
+pool_17142,candidate,17142,2,urban,32.188006,34.98959,images/review/pool_17142.png,images/clip/pool_17142.png,trees,0.498,pool,maybe,0.666,no,no
+pool_17184,candidate,17184,3,natural,31.819851,34.67723,images/review/pool_17184.png,images/clip/pool_17184.png,a pond with water,0.192,pool,,0.246,maybe,
+pool_17276,candidate,17276,2,natural,32.304391,35.048499,images/review/pool_17276.png,images/clip/pool_17276.png,solar panels,0.91,not_pool,,0.821,no,
+pool_17300,candidate,17300,3,agriculture,32.265215,34.857374,images/review/pool_17300.png,images/clip/pool_17300.png,a wetland,0.024,pool,maybe,0.234,maybe,maybe
+pool_17301,candidate,17301,5,agriculture,32.260485,34.848526,images/review/pool_17301.png,images/clip/pool_17301.png,trees,0.079,pool,maybe,0.186,maybe,maybe
+pool_17302,candidate,17302,2,natural,32.256391,34.838858,images/review/pool_17302.png,images/clip/pool_17302.png,trees,0.184,pool,maybe,0.306,maybe,maybe
+pool_17303,candidate,17303,5,natural,32.247604,34.852056,images/review/pool_17303.png,images/clip/pool_17303.png,a wetland,0.204,pool,,0.348,maybe,
+pool_17304,candidate,17304,5,natural,32.248793,34.863134,images/review/pool_17304.png,images/clip/pool_17304.png,an agricultural field,0.01,pool,maybe,0.395,maybe,maybe
+pool_17337,candidate,17337,3,natural,31.825357,34.664099,images/review/pool_17337.png,images/clip/pool_17337.png,a paved road,0.622,not_pool,,0.392,maybe,
+pool_17361,candidate,17361,2,agriculture,31.696437,34.725433,images/review/pool_17361.png,images/clip/pool_17361.png,an agricultural field,0.407,pool,no,0.564,no,no
+pool_17399,candidate,17399,3,natural,32.170147,34.966114,images/review/pool_17399.png,images/clip/pool_17399.png,an agricultural field,0.7,not_pool,,0.876,no,
+pool_17420,candidate,17420,4,agriculture,31.948561,34.867974,images/review/pool_17420.png,images/clip/pool_17420.png,an agricultural field,0.507,not_pool,,0.79,no,
+pool_17438,candidate,17438,2,urban,32.195407,35.010322,images/review/pool_17438.png,images/clip/pool_17438.png,a swimming pool,0.999,not_pool,,0.849,no,
+pool_17465,candidate,17465,2,natural,31.973945,35.040224,images/review/pool_17465.png,images/clip/pool_17465.png,a swimming pool,0.691,not_pool,,0.378,maybe,
+pool_17480,candidate,17480,2,agriculture,31.63277,34.755569,images/review/pool_17480.png,images/clip/pool_17480.png,a construction site,0.985,not_pool,,0.866,no,
+pool_17514,candidate,17514,2,urban,32.451812,35.174524,images/review/pool_17514.png,images/clip/pool_17514.png,a construction site,0.974,not_pool,,0.75,no,
+pool_17548,candidate,17548,3,agriculture,32.130688,34.906111,images/review/pool_17548.png,images/clip/pool_17548.png,a paved road,0.708,not_pool,maybe,0.379,maybe,maybe
+pool_17564,candidate,17564,2,natural,31.958024,34.731146,images/review/pool_17564.png,images/clip/pool_17564.png,trees,0.15,pool,maybe,0.494,maybe,no
+pool_17578,candidate,17578,2,rural_settlement,32.591666,35.075579,images/review/pool_17578.png,images/clip/pool_17578.png,trees,0.169,pool,maybe,0.594,no,no
+pool_17579,candidate,17579,2,rural_settlement,32.561164,35.076454,images/review/pool_17579.png,images/clip/pool_17579.png,a concrete-lined reservoir,0.802,not_pool,,0.705,no,
+pool_17603,candidate,17603,2,natural,32.182645,35.027717,images/review/pool_17603.png,images/clip/pool_17603.png,a construction site,0.885,not_pool,,0.796,no,
+pool_17605,candidate,17605,2,natural,32.145556,35.002496,images/review/pool_17605.png,images/clip/pool_17605.png,an agricultural field,0.39,pool,no,0.814,no,no
+pool_17611,candidate,17611,3,urban,32.067445,35.076585,images/review/pool_17611.png,images/clip/pool_17611.png,a construction site,0.666,not_pool,,0.869,no,
+pool_17670,candidate,17670,2,natural,32.199277,34.980444,images/review/pool_17670.png,images/clip/pool_17670.png,trees,0.562,not_pool,no,0.772,no,no
+pool_17719,candidate,17719,2,urban,32.364552,35.069623,images/review/pool_17719.png,images/clip/pool_17719.png,a construction site,0.971,not_pool,no,0.823,no,no
+pool_17733,candidate,17733,2,urban,32.377352,35.158411,images/review/pool_17733.png,images/clip/pool_17733.png,a building roof,0.791,not_pool,,0.747,no,
+pool_17734,candidate,17734,2,natural,32.375401,35.16074,images/review/pool_17734.png,images/clip/pool_17734.png,a construction site,0.895,not_pool,,0.69,no,
+pool_17742,candidate,17742,2,natural,32.28026,35.002675,images/review/pool_17742.png,images/clip/pool_17742.png,a construction site,0.802,not_pool,,0.55,no,
+pool_17754,candidate,17754,2,natural,32.276571,34.986395,images/review/pool_17754.png,images/clip/pool_17754.png,a construction site,0.336,pool,,0.455,maybe,
+pool_17757,candidate,17757,2,natural,32.273989,34.986612,images/review/pool_17757.png,images/clip/pool_17757.png,a swimming pool,0.997,not_pool,,0.767,no,
+pool_17761,candidate,17761,2,urban,32.22357,34.954334,images/review/pool_17761.png,images/clip/pool_17761.png,a quarry,0.709,not_pool,,0.574,no,
+pool_17779,candidate,17779,3,agriculture,32.134464,34.930326,images/review/pool_17779.png,images/clip/pool_17779.png,an agricultural field,0.019,pool,,0.501,no,
+pool_17826,candidate,17826,2,rural_settlement,31.85947,34.761359,images/review/pool_17826.png,images/clip/pool_17826.png,a construction site,0.822,not_pool,,0.736,no,
+pool_17852,candidate,17852,2,agriculture,32.416115,34.944166,images/review/pool_17852.png,images/clip/pool_17852.png,a pond with water,0.078,pool,,0.365,maybe,
+pool_17853,candidate,17853,2,agriculture,32.358005,34.897729,images/review/pool_17853.png,images/clip/pool_17853.png,solar panels,0.852,not_pool,,0.763,no,
+pool_17861,candidate,17861,4,agriculture,32.318879,35.018442,images/review/pool_17861.png,images/clip/pool_17861.png,a construction site,0.692,not_pool,,0.742,no,
+pool_17873,candidate,17873,2,natural,32.186466,34.991872,images/review/pool_17873.png,images/clip/pool_17873.png,a construction site,0.784,not_pool,,0.691,no,
+pool_17896,candidate,17896,2,urban,31.976311,34.758701,images/review/pool_17896.png,images/clip/pool_17896.png,a construction site,0.658,not_pool,,0.746,no,
+pool_17919,candidate,17919,2,urban,32.180008,34.847022,images/review/pool_17919.png,images/clip/pool_17919.png,a construction site,0.508,not_pool,,0.647,no,
+pool_17949,candidate,17949,2,natural,32.011455,34.9741,images/review/pool_17949.png,images/clip/pool_17949.png,trees,0.511,not_pool,,0.376,maybe,
+pool_17991,candidate,17991,2,quarry,32.800106,35.215292,images/review/pool_17991.png,images/clip/pool_17991.png,a quarry,0.463,pool,maybe,0.247,maybe,maybe
+pool_17997,candidate,17997,2,urban,32.707496,35.041275,images/review/pool_17997.png,images/clip/pool_17997.png,a construction site,0.925,not_pool,,0.84,no,
+pool_18014,candidate,18014,2,urban,32.433077,34.890412,images/review/pool_18014.png,images/clip/pool_18014.png,trees,0.404,pool,,0.245,maybe,
+pool_18045,candidate,18045,2,natural,31.695767,34.743956,images/review/pool_18045.png,images/clip/pool_18045.png,grassland or shrubland,0.189,pool,maybe,0.242,maybe,maybe
+pool_18113,candidate,18113,5,agriculture,31.8325,34.746824,images/review/pool_18113.png,images/clip/pool_18113.png,an agricultural field,0.305,pool,no,0.809,no,no
+pool_18156,candidate,18156,2,agriculture,32.259006,34.95374,images/review/pool_18156.png,images/clip/pool_18156.png,a pond with water,0.395,pool,,0.623,no,
+pool_18161,candidate,18161,3,quarry,32.011405,34.976797,images/review/pool_18161.png,images/clip/pool_18161.png,a paved road,0.782,not_pool,maybe,0.357,maybe,maybe
+pool_18162,candidate,18162,3,quarry,32.010846,34.977712,images/review/pool_18162.png,images/clip/pool_18162.png,a pond with water,0.624,not_pool,,0.404,maybe,
+pool_18163,candidate,18163,2,natural,31.938698,35.049957,images/review/pool_18163.png,images/clip/pool_18163.png,trees,0.431,pool,no,0.454,maybe,maybe
+pool_18200,candidate,18200,2,natural,32.459612,35.133609,images/review/pool_18200.png,images/clip/pool_18200.png,a construction site,0.726,not_pool,,0.829,no,
+pool_18205,candidate,18205,3,natural,32.34193,35.055242,images/review/pool_18205.png,images/clip/pool_18205.png,a building roof,0.864,not_pool,no,0.776,no,no
+pool_18206,candidate,18206,2,natural,32.313728,35.063214,images/review/pool_18206.png,images/clip/pool_18206.png,a construction site,0.934,not_pool,,0.763,no,
+pool_18207,candidate,18207,2,natural,32.301188,35.065656,images/review/pool_18207.png,images/clip/pool_18207.png,solar panels,0.942,not_pool,no,0.866,no,no
+pool_18210,candidate,18210,3,natural,32.341566,35.108344,images/review/pool_18210.png,images/clip/pool_18210.png,a building roof,0.929,not_pool,,0.756,no,
+pool_18217,candidate,18217,2,urban,32.502524,35.171833,images/review/pool_18217.png,images/clip/pool_18217.png,a construction site,0.791,not_pool,no,0.792,no,no
+pool_18218,candidate,18218,3,urban,32.452142,35.172334,images/review/pool_18218.png,images/clip/pool_18218.png,a construction site,0.864,not_pool,,0.826,no,
+pool_18231,candidate,18231,2,park,32.845169,35.060614,images/review/pool_18231.png,images/clip/pool_18231.png,trees,0.365,pool,,0.433,maybe,
+pool_18242,candidate,18242,2,industry,32.226481,34.97766,images/review/pool_18242.png,images/clip/pool_18242.png,a parking lot,0.64,not_pool,,0.627,no,
+pool_18247,candidate,18247,5,natural,32.214146,34.962819,images/review/pool_18247.png,images/clip/pool_18247.png,an agricultural field,0.281,pool,,0.537,no,
+pool_18249,candidate,18249,5,natural,32.040308,34.793053,images/review/pool_18249.png,images/clip/pool_18249.png,a playground,0.973,not_pool,,0.538,no,
+pool_18253,candidate,18253,5,agriculture,31.845964,34.81316,images/review/pool_18253.png,images/clip/pool_18253.png,a construction site,0.823,not_pool,no,0.78,no,no
+pool_18256,candidate,18256,2,agriculture,31.840199,34.812932,images/review/pool_18256.png,images/clip/pool_18256.png,a wetland,0.529,not_pool,,0.554,no,
+pool_18267,candidate,18267,3,urban,32.384144,35.053181,images/review/pool_18267.png,images/clip/pool_18267.png,trees,0.42,pool,,0.785,no,
+pool_18281,candidate,18281,2,industry,31.739485,34.958315,images/review/pool_18281.png,images/clip/pool_18281.png,a construction site,0.986,not_pool,,0.67,no,
+pool_18291,candidate,18291,3,agriculture,31.886634,34.900245,images/review/pool_18291.png,images/clip/pool_18291.png,an agricultural field,0.521,not_pool,no,0.695,no,no
+pool_18294,candidate,18294,2,natural,31.865702,35.050634,images/review/pool_18294.png,images/clip/pool_18294.png,an agricultural field,0.079,pool,,0.72,no,
+pool_18315,candidate,18315,4,urban,32.050447,34.878197,images/review/pool_18315.png,images/clip/pool_18315.png,a swimming pool,1.0,not_pool,,0.821,no,
+pool_18337,candidate,18337,3,agriculture,31.939605,34.769266,images/review/pool_18337.png,images/clip/pool_18337.png,solar panels,0.613,not_pool,,0.831,no,
+pool_18353,candidate,18353,3,agriculture,31.801149,34.794478,images/review/pool_18353.png,images/clip/pool_18353.png,an agricultural field,0.15,pool,no,0.592,no,no
+pool_18415,candidate,18415,2,agriculture,31.558468,34.767103,images/review/pool_18415.png,images/clip/pool_18415.png,a construction site,0.815,not_pool,no,0.784,no,no
+pool_18422,candidate,18422,2,agriculture,31.744838,34.601463,images/review/pool_18422.png,images/clip/pool_18422.png,a construction site,0.771,not_pool,,0.582,no,
+pool_18477,candidate,18477,5,park,32.041229,34.823257,images/review/pool_18477.png,images/clip/pool_18477.png,trees,0.539,not_pool,,0.419,maybe,
+pool_18528,candidate,18528,2,agriculture,31.981153,34.942833,images/review/pool_18528.png,images/clip/pool_18528.png,a construction site,0.973,not_pool,,0.766,no,
+pool_18573,candidate,18573,3,natural,32.390015,35.06557,images/review/pool_18573.png,images/clip/pool_18573.png,an agricultural field,0.154,pool,,0.764,no,
+pool_18574,candidate,18574,2,natural,32.389681,35.066523,images/review/pool_18574.png,images/clip/pool_18574.png,an agricultural field,0.44,pool,no,0.868,no,no
+pool_18584,candidate,18584,4,quarry,31.764462,35.019667,images/review/pool_18584.png,images/clip/pool_18584.png,bare soil,0.55,not_pool,,0.257,maybe,
+pool_18598,candidate,18598,2,natural,31.861438,35.161989,images/review/pool_18598.png,images/clip/pool_18598.png,a construction site,0.854,not_pool,,0.792,no,
+pool_18602,candidate,18602,2,natural,32.170844,35.052092,images/review/pool_18602.png,images/clip/pool_18602.png,a construction site,0.704,not_pool,,0.726,no,
+pool_18642,candidate,18642,3,agriculture,31.790164,34.764692,images/review/pool_18642.png,images/clip/pool_18642.png,an agricultural field,0.388,pool,,0.853,no,
+pool_18653,candidate,18653,2,agriculture,32.199274,34.965488,images/review/pool_18653.png,images/clip/pool_18653.png,an agricultural field,0.537,not_pool,,0.769,no,
+pool_18683,candidate,18683,5,quarry,32.015865,34.982054,images/review/pool_18683.png,images/clip/pool_18683.png,a pond with water,0.419,pool,maybe,0.266,maybe,maybe
+pool_18718,candidate,18718,2,natural,32.331821,35.126506,images/review/pool_18718.png,images/clip/pool_18718.png,a construction site,0.764,not_pool,,0.729,no,
+pool_18764,candidate,18764,2,agriculture,32.465258,34.939295,images/review/pool_18764.png,images/clip/pool_18764.png,trees,0.153,pool,,0.261,maybe,
+pool_18782,candidate,18782,2,agriculture,32.356349,34.93051,images/review/pool_18782.png,images/clip/pool_18782.png,shade nets,0.765,not_pool,no,0.649,no,no
+pool_18789,candidate,18789,5,agriculture,31.756707,34.834903,images/review/pool_18789.png,images/clip/pool_18789.png,an agricultural field,0.047,pool,no,0.646,no,no
+pool_18790,candidate,18790,3,agriculture,31.755162,34.834075,images/review/pool_18790.png,images/clip/pool_18790.png,an agricultural field,0.103,pool,,0.627,no,
+pool_18810,candidate,18810,2,natural,32.189348,34.993837,images/review/pool_18810.png,images/clip/pool_18810.png,a construction site,0.758,not_pool,,0.825,no,
+pool_18812,candidate,18812,3,urban,32.180117,34.972579,images/review/pool_18812.png,images/clip/pool_18812.png,trees,0.592,not_pool,,0.833,no,
+pool_18816,candidate,18816,2,natural,32.134051,35.082787,images/review/pool_18816.png,images/clip/pool_18816.png,a construction site,0.777,not_pool,,0.705,no,
+pool_18868,candidate,18868,2,natural,31.914429,35.160697,images/review/pool_18868.png,images/clip/pool_18868.png,a construction site,0.908,not_pool,,0.717,no,
+pool_18948,candidate,18948,2,natural,32.450885,35.181405,images/review/pool_18948.png,images/clip/pool_18948.png,a construction site,0.953,not_pool,,0.786,no,
+pool_18951,candidate,18951,2,natural,32.386747,35.081931,images/review/pool_18951.png,images/clip/pool_18951.png,a construction site,0.814,not_pool,,0.828,no,
+pool_18980,candidate,18980,3,agriculture,31.659114,34.709128,images/review/pool_18980.png,images/clip/pool_18980.png,a paved road,0.575,not_pool,maybe,0.205,maybe,maybe
+pool_19122,candidate,19122,2,natural,31.923225,35.194932,images/review/pool_19122.png,images/clip/pool_19122.png,a construction site,0.906,not_pool,no,0.641,no,no
+pool_19135,candidate,19135,4,agriculture,31.634212,34.611341,images/review/pool_19135.png,images/clip/pool_19135.png,a construction site,0.587,not_pool,,0.683,no,
+pool_19141,candidate,19141,2,agriculture,31.612787,34.685595,images/review/pool_19141.png,images/clip/pool_19141.png,a concrete-lined reservoir,0.656,not_pool,,0.53,no,
+pool_19168,candidate,19168,2,natural,32.403875,35.079485,images/review/pool_19168.png,images/clip/pool_19168.png,a building roof,0.877,not_pool,,0.769,no,
+pool_19181,candidate,19181,3,agriculture,31.531051,34.935152,images/review/pool_19181.png,images/clip/pool_19181.png,an agricultural field,0.249,pool,no,0.796,no,no
+pool_19198,candidate,19198,5,urban,32.291144,34.846743,images/review/pool_19198.png,images/clip/pool_19198.png,trees,0.091,pool,,0.315,maybe,
+pool_19240,candidate,19240,3,industry,31.735432,34.953255,images/review/pool_19240.png,images/clip/pool_19240.png,a parking lot,0.975,not_pool,,0.75,no,
+pool_19252,candidate,19252,4,urban,32.187711,34.991193,images/review/pool_19252.png,images/clip/pool_19252.png,a construction site,0.933,not_pool,,0.852,no,
+pool_19253,candidate,19253,2,natural,32.186813,34.990497,images/review/pool_19253.png,images/clip/pool_19253.png,a construction site,0.927,not_pool,no,0.683,no,no
+pool_19260,candidate,19260,2,natural,32.120553,35.020231,images/review/pool_19260.png,images/clip/pool_19260.png,a construction site,0.65,not_pool,,0.79,no,
+pool_19334,candidate,19334,2,natural,32.280294,35.005388,images/review/pool_19334.png,images/clip/pool_19334.png,trees,0.366,pool,maybe,0.384,maybe,maybe
+pool_19345,candidate,19345,4,urban,31.937573,35.048476,images/review/pool_19345.png,images/clip/pool_19345.png,a construction site,0.925,not_pool,,0.752,no,
+pool_19366,candidate,19366,3,natural,31.549097,34.843027,images/review/pool_19366.png,images/clip/pool_19366.png,bare soil,0.362,pool,,0.439,maybe,
+pool_19410,candidate,19410,4,natural,31.566775,34.959822,images/review/pool_19410.png,images/clip/pool_19410.png,a building roof,0.943,not_pool,no,0.813,no,no
+pool_19458,candidate,19458,2,natural,31.862687,35.051092,images/review/pool_19458.png,images/clip/pool_19458.png,an agricultural field,0.405,pool,no,0.829,no,no
+pool_19467,candidate,19467,2,urban,32.18077,35.058282,images/review/pool_19467.png,images/clip/pool_19467.png,a construction site,0.932,not_pool,no,0.853,no,no
+pool_19519,candidate,19519,2,urban,31.806891,34.79157,images/review/pool_19519.png,images/clip/pool_19519.png,a construction site,0.928,not_pool,,0.554,no,
+pool_19565,candidate,19565,3,infrastructure,31.641516,34.527684,images/review/pool_19565.png,images/clip/pool_19565.png,a quarry,0.596,not_pool,maybe,0.245,maybe,maybe
+pool_19570,candidate,19570,4,agriculture,31.614309,34.617168,images/review/pool_19570.png,images/clip/pool_19570.png,shade nets,0.661,not_pool,no,0.679,no,no
+pool_19611,candidate,19611,4,natural,32.386954,35.084402,images/review/pool_19611.png,images/clip/pool_19611.png,solar panels,0.897,not_pool,,0.754,no,
+pool_19681,candidate,19681,2,agriculture,31.735572,34.776498,images/review/pool_19681.png,images/clip/pool_19681.png,an agricultural field,0.011,pool,,0.776,no,
+pool_19694,candidate,19694,3,agriculture,31.7584,34.842815,images/review/pool_19694.png,images/clip/pool_19694.png,a wetland,0.123,pool,,0.372,maybe,
+pool_19742,candidate,19742,2,rural_settlement,32.014403,34.931014,images/review/pool_19742.png,images/clip/pool_19742.png,a construction site,0.774,not_pool,,0.829,no,
+pool_19745,candidate,19745,2,infrastructure,31.959419,34.735823,images/review/pool_19745.png,images/clip/pool_19745.png,a construction site,0.991,not_pool,,0.796,no,
+pool_19797,candidate,19797,4,urban,31.934319,35.051377,images/review/pool_19797.png,images/clip/pool_19797.png,trees,0.573,not_pool,maybe,0.35,maybe,maybe
+pool_19832,candidate,19832,2,natural,32.231879,35.031315,images/review/pool_19832.png,images/clip/pool_19832.png,a construction site,0.564,not_pool,maybe,0.529,no,no
+pool_19854,candidate,19854,2,infrastructure,32.116644,34.867899,images/review/pool_19854.png,images/clip/pool_19854.png,a construction site,0.771,not_pool,no,0.782,no,no
+pool_19884,candidate,19884,5,park,32.041936,34.8137,images/review/pool_19884.png,images/clip/pool_19884.png,a wetland,0.119,pool,,0.285,maybe,
+pool_19898,candidate,19898,5,natural,32.034484,34.810424,images/review/pool_19898.png,images/clip/pool_19898.png,a quarry,0.795,not_pool,,0.349,maybe,
+pool_19902,candidate,19902,4,park,32.029652,34.815138,images/review/pool_19902.png,images/clip/pool_19902.png,a quarry,0.718,not_pool,,0.232,maybe,
+pool_19917,candidate,19917,2,agriculture,31.631941,34.749256,images/review/pool_19917.png,images/clip/pool_19917.png,trees,0.471,pool,,0.631,no,
+pool_19925,candidate,19925,2,natural,31.600767,34.50676,images/review/pool_19925.png,images/clip/pool_19925.png,trees,0.111,pool,,0.33,maybe,
+pool_19937,candidate,19937,2,natural,31.601851,34.533243,images/review/pool_19937.png,images/clip/pool_19937.png,a wetland,0.104,pool,,0.174,maybe,
+pool_19996,candidate,19996,2,natural,32.172678,35.038622,images/review/pool_19996.png,images/clip/pool_19996.png,a construction site,0.976,not_pool,,0.808,no,
+pool_20023,candidate,20023,5,urban,31.97537,34.757627,images/review/pool_20023.png,images/clip/pool_20023.png,a construction site,0.857,not_pool,,0.632,no,
+pool_20119,candidate,20119,2,natural,32.296123,35.052575,images/review/pool_20119.png,images/clip/pool_20119.png,a construction site,0.81,not_pool,no,0.678,no,no
+pool_20200,candidate,20200,5,quarry,31.916676,34.899393,images/review/pool_20200.png,images/clip/pool_20200.png,a quarry,0.934,not_pool,,0.494,maybe,
+pool_20258,candidate,20258,2,agriculture,31.788325,34.747928,images/review/pool_20258.png,images/clip/pool_20258.png,a building roof,0.959,not_pool,,0.769,no,
+pool_20266,candidate,20266,3,natural,32.19822,34.982494,images/review/pool_20266.png,images/clip/pool_20266.png,a building roof,0.962,not_pool,,0.889,no,
+pool_20336,candidate,20336,3,quarry,32.802106,35.219911,images/review/pool_20336.png,images/clip/pool_20336.png,a quarry,0.417,pool,,0.18,maybe,
+pool_20340,candidate,20340,2,natural,32.38467,35.079749,images/review/pool_20340.png,images/clip/pool_20340.png,a construction site,0.98,not_pool,,0.755,no,
+pool_20420,candidate,20420,3,natural,31.976361,34.902312,images/review/pool_20420.png,images/clip/pool_20420.png,bare soil,0.22,pool,maybe,0.4,maybe,maybe
+pool_20493,candidate,20493,2,natural,31.747862,34.938846,images/review/pool_20493.png,images/clip/pool_20493.png,trees,0.353,pool,,0.574,no,
+pool_20538,candidate,20538,3,agriculture,31.824919,34.842744,images/review/pool_20538.png,images/clip/pool_20538.png,bare soil,0.066,pool,maybe,0.45,maybe,maybe
+pool_20548,candidate,20548,4,agriculture,31.784166,34.670135,images/review/pool_20548.png,images/clip/pool_20548.png,a quarry,0.44,pool,,0.363,maybe,
+pool_20566,candidate,20566,2,natural,31.952027,35.164823,images/review/pool_20566.png,images/clip/pool_20566.png,a construction site,0.79,not_pool,,0.611,no,
+pool_20665,candidate,20665,2,urban,32.403243,35.023661,images/review/pool_20665.png,images/clip/pool_20665.png,shade nets,0.834,not_pool,,0.705,no,
+pool_20683,candidate,20683,2,urban,32.190791,34.98872,images/review/pool_20683.png,images/clip/pool_20683.png,a construction site,0.94,not_pool,,0.773,no,
+pool_20685,candidate,20685,2,natural,32.174752,35.047882,images/review/pool_20685.png,images/clip/pool_20685.png,a construction site,0.83,not_pool,,0.849,no,
+pool_20697,candidate,20697,3,urban,32.008034,34.952637,images/review/pool_20697.png,images/clip/pool_20697.png,a construction site,0.845,not_pool,no,0.594,no,no
+pool_20769,candidate,20769,2,natural,31.961358,35.195254,images/review/pool_20769.png,images/clip/pool_20769.png,a swimming pool,0.973,not_pool,,0.754,no,
+pool_20781,candidate,20781,2,agriculture,31.527888,34.619108,images/review/pool_20781.png,images/clip/pool_20781.png,an agricultural field,0.208,pool,no,0.817,no,no
+pool_20786,candidate,20786,3,natural,32.458191,35.152567,images/review/pool_20786.png,images/clip/pool_20786.png,a pond with water,0.478,pool,maybe,0.279,maybe,maybe
+pool_20796,candidate,20796,2,urban,32.385678,35.069481,images/review/pool_20796.png,images/clip/pool_20796.png,a construction site,0.602,not_pool,,0.662,no,
+pool_20797,candidate,20797,2,urban,32.385326,35.068184,images/review/pool_20797.png,images/clip/pool_20797.png,a construction site,0.924,not_pool,no,0.817,no,no
+pool_20805,candidate,20805,2,natural,32.751153,35.26326,images/review/pool_20805.png,images/clip/pool_20805.png,a pond with water,0.253,pool,maybe,0.373,maybe,maybe
+pool_20848,candidate,20848,2,agriculture,31.843358,34.821244,images/review/pool_20848.png,images/clip/pool_20848.png,trees,0.601,not_pool,,0.813,no,
+pool_20896,candidate,20896,2,industry,31.773199,34.993229,images/review/pool_20896.png,images/clip/pool_20896.png,bare soil,0.249,pool,maybe,0.261,maybe,maybe
+pool_20900,candidate,20900,2,urban,31.91935,34.879715,images/review/pool_20900.png,images/clip/pool_20900.png,a quarry,0.948,not_pool,,0.368,maybe,
+pool_20921,candidate,20921,2,agriculture,32.05919,34.934004,images/review/pool_20921.png,images/clip/pool_20921.png,a swimming pool,0.853,not_pool,no,0.655,no,no
+pool_20925,candidate,20925,2,natural,32.017461,35.046193,images/review/pool_20925.png,images/clip/pool_20925.png,a construction site,0.934,not_pool,no,0.799,no,no
+pool_20939,candidate,20939,2,urban,32.042196,34.856082,images/review/pool_20939.png,images/clip/pool_20939.png,a construction site,0.669,not_pool,,0.829,no,
+pool_21036,candidate,21036,2,agriculture,31.597178,34.767795,images/review/pool_21036.png,images/clip/pool_21036.png,a swimming pool,0.994,not_pool,,0.781,no,
+pool_21088,candidate,21088,2,agriculture,32.192868,34.959684,images/review/pool_21088.png,images/clip/pool_21088.png,a swimming pool,0.556,not_pool,,0.784,no,
+pool_21093,candidate,21093,4,agriculture,32.18907,34.959206,images/review/pool_21093.png,images/clip/pool_21093.png,a sports field,0.791,not_pool,,0.711,no,
+pool_21098,candidate,21098,2,agriculture,32.184062,34.959014,images/review/pool_21098.png,images/clip/pool_21098.png,a construction site,0.858,not_pool,,0.835,no,
+pool_21100,candidate,21100,5,agriculture,32.179137,34.959966,images/review/pool_21100.png,images/clip/pool_21100.png,an agricultural field,0.251,pool,,0.846,no,
+pool_21103,candidate,21103,3,agriculture,32.142426,34.923965,images/review/pool_21103.png,images/clip/pool_21103.png,an agricultural field,0.031,pool,maybe,0.379,maybe,maybe
+pool_21177,candidate,21177,2,agriculture,31.764364,34.673092,images/review/pool_21177.png,images/clip/pool_21177.png,a construction site,0.807,not_pool,,0.53,no,
+pool_21204,candidate,21204,4,agriculture,31.753108,34.670648,images/review/pool_21204.png,images/clip/pool_21204.png,trees,0.387,pool,no,0.633,no,no
+pool_21246,candidate,21246,2,agriculture,31.796926,34.876471,images/review/pool_21246.png,images/clip/pool_21246.png,a construction site,0.89,not_pool,,0.804,no,
+pool_21251,candidate,21251,4,agriculture,31.757775,34.838226,images/review/pool_21251.png,images/clip/pool_21251.png,an agricultural field,0.166,pool,no,0.649,no,no
+pool_21288,candidate,21288,2,agriculture,32.024023,34.924391,images/review/pool_21288.png,images/clip/pool_21288.png,an agricultural field,0.584,not_pool,,0.651,no,
+pool_21332,candidate,21332,3,agriculture,32.30349,35.017311,images/review/pool_21332.png,images/clip/pool_21332.png,an agricultural field,0.432,pool,,0.722,no,
+pool_21333,candidate,21333,5,natural,32.298844,35.028415,images/review/pool_21333.png,images/clip/pool_21333.png,a construction site,0.882,not_pool,,0.749,no,
+pool_21352,candidate,21352,2,agriculture,31.613108,34.583973,images/review/pool_21352.png,images/clip/pool_21352.png,an agricultural field,0.059,pool,,0.717,no,
+pool_21372,candidate,21372,5,natural,32.304396,35.046845,images/review/pool_21372.png,images/clip/pool_21372.png,an agricultural field,0.416,pool,,0.752,no,
+pool_21374,candidate,21374,4,urban,32.281928,35.075679,images/review/pool_21374.png,images/clip/pool_21374.png,a concrete-lined reservoir,0.957,not_pool,,0.673,no,
+pool_21428,candidate,21428,2,natural,31.714336,34.784929,images/review/pool_21428.png,images/clip/pool_21428.png,an agricultural field,0.026,pool,,0.613,no,
+pool_21432,candidate,21432,2,urban,31.691641,34.590063,images/review/pool_21432.png,images/clip/pool_21432.png,a wetland,0.178,pool,,0.288,maybe,
+pool_21480,candidate,21480,2,natural,31.622442,34.543889,images/review/pool_21480.png,images/clip/pool_21480.png,bare soil,0.1,pool,,0.19,maybe,
+pool_21566,candidate,21566,3,natural,32.412573,35.06448,images/review/pool_21566.png,images/clip/pool_21566.png,a building roof,0.72,not_pool,,0.88,no,
+pool_21596,candidate,21596,2,natural,32.126641,35.002905,images/review/pool_21596.png,images/clip/pool_21596.png,a building roof,0.901,not_pool,,0.901,no,
+pool_21638,candidate,21638,2,agriculture,31.778226,34.76914,images/review/pool_21638.png,images/clip/pool_21638.png,a quarry,0.518,not_pool,,0.514,no,
+pool_21674,candidate,21674,2,agriculture,32.252708,34.944496,images/review/pool_21674.png,images/clip/pool_21674.png,an agricultural field,0.049,pool,,0.694,no,
+pool_21725,candidate,21725,2,natural,32.282285,35.05323,images/review/pool_21725.png,images/clip/pool_21725.png,a construction site,0.92,not_pool,,0.777,no,
+pool_21727,candidate,21727,2,natural,32.188265,35.044225,images/review/pool_21727.png,images/clip/pool_21727.png,a construction site,0.677,not_pool,no,0.652,no,no
+pool_21728,candidate,21728,4,natural,32.294063,35.075498,images/review/pool_21728.png,images/clip/pool_21728.png,a construction site,0.921,not_pool,,0.756,no,
+pool_21762,candidate,21762,2,agriculture,32.405046,35.019185,images/review/pool_21762.png,images/clip/pool_21762.png,solar panels,0.801,not_pool,,0.791,no,
+pool_21768,candidate,21768,3,agriculture,32.402079,35.016471,images/review/pool_21768.png,images/clip/pool_21768.png,a construction site,0.731,not_pool,,0.709,no,
+pool_21780,candidate,21780,5,natural,32.106545,34.839407,images/review/pool_21780.png,images/clip/pool_21780.png,a pond with water,0.212,pool,maybe,0.435,maybe,maybe
+pool_21942,candidate,21942,3,urban,32.481957,34.918744,images/review/pool_21942.png,images/clip/pool_21942.png,bare soil,0.029,pool,,0.154,maybe,
+pool_21952,candidate,21952,2,agriculture,32.407858,34.940241,images/review/pool_21952.png,images/clip/pool_21952.png,a paved road,0.647,not_pool,,0.373,maybe,
+pool_21974,candidate,21974,3,quarry,32.060279,34.961837,images/review/pool_21974.png,images/clip/pool_21974.png,a paved road,0.847,not_pool,,0.384,maybe,
+pool_22036,candidate,22036,2,natural,31.593916,34.521789,images/review/pool_22036.png,images/clip/pool_22036.png,a wetland,0.186,pool,,0.29,maybe,
+pool_22059,candidate,22059,2,natural,32.454789,35.163315,images/review/pool_22059.png,images/clip/pool_22059.png,a concrete-lined reservoir,0.96,not_pool,,0.74,no,
+pool_22081,candidate,22081,2,agriculture,32.602598,34.942438,images/review/pool_22081.png,images/clip/pool_22081.png,a construction site,0.889,not_pool,,0.593,no,
+pool_22093,candidate,22093,2,natural,32.401431,35.066648,images/review/pool_22093.png,images/clip/pool_22093.png,trees,0.32,pool,no,0.704,no,no
+pool_22111,candidate,22111,2,urban,31.917668,34.883731,images/review/pool_22111.png,images/clip/pool_22111.png,a construction site,0.96,not_pool,maybe,0.521,no,no
+pool_22189,candidate,22189,3,natural,31.979679,35.025768,images/review/pool_22189.png,images/clip/pool_22189.png,a construction site,0.688,not_pool,no,0.728,no,no
+pool_22193,candidate,22193,2,natural,31.911786,35.158421,images/review/pool_22193.png,images/clip/pool_22193.png,a construction site,0.967,not_pool,,0.72,no,
+pool_22258,candidate,22258,2,quarry,32.800162,35.213119,images/review/pool_22258.png,images/clip/pool_22258.png,trees,0.167,pool,,0.253,maybe,
+pool_22264,candidate,22264,2,natural,32.398401,35.068484,images/review/pool_22264.png,images/clip/pool_22264.png,trees,0.475,pool,,0.614,no,
+pool_22413,candidate,22413,2,natural,32.336358,35.025573,images/review/pool_22413.png,images/clip/pool_22413.png,a construction site,0.811,not_pool,,0.865,no,
+pool_22433,candidate,22433,2,natural,32.034947,35.02062,images/review/pool_22433.png,images/clip/pool_22433.png,a construction site,0.663,not_pool,,0.726,no,
+pool_22482,candidate,22482,2,agriculture,31.786161,34.74784,images/review/pool_22482.png,images/clip/pool_22482.png,a building roof,0.635,not_pool,,0.776,no,
+pool_22548,candidate,22548,2,agriculture,31.561759,34.794941,images/review/pool_22548.png,images/clip/pool_22548.png,bare soil,0.219,pool,,0.636,no,
+pool_22567,candidate,22567,2,natural,32.182701,35.125276,images/review/pool_22567.png,images/clip/pool_22567.png,a construction site,0.653,not_pool,,0.695,no,
+pool_22597,candidate,22597,3,urban,32.135309,34.794656,images/review/pool_22597.png,images/clip/pool_22597.png,a pond with water,0.25,pool,,0.343,maybe,
+pool_22630,candidate,22630,4,natural,32.151752,35.037665,images/review/pool_22630.png,images/clip/pool_22630.png,a paved road,0.834,not_pool,,0.849,no,
+pool_22731,candidate,22731,2,natural,32.309144,35.05897,images/review/pool_22731.png,images/clip/pool_22731.png,a building roof,0.917,not_pool,no,0.85,no,no
+pool_22801,candidate,22801,5,agriculture,32.502162,34.943093,images/review/pool_22801.png,images/clip/pool_22801.png,a wetland,0.184,pool,,0.35,maybe,
+pool_22808,candidate,22808,2,natural,32.257221,34.98405,images/review/pool_22808.png,images/clip/pool_22808.png,a construction site,0.887,not_pool,,0.692,no,
+pool_22830,candidate,22830,3,natural,32.231031,34.97631,images/review/pool_22830.png,images/clip/pool_22830.png,a construction site,0.878,not_pool,,0.556,no,
+pool_22831,candidate,22831,5,natural,32.231282,34.969717,images/review/pool_22831.png,images/clip/pool_22831.png,a playground,0.91,not_pool,no,0.589,no,no
